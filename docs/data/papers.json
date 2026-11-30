@@ -1,6 +1,45 @@
 {
   "papers": [
     {
+      "id": "nber_w36074",
+      "title": "The Impact of Medicare on Life Expectancy",
+      "authors": [
+        {
+          "name": "Andrew Goodman-Bacon",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Charles Hutchinson",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Adriana Lleras-Muney",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Joseph Price",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Dahai Yue",
+          "affiliation": "NBER"
+        }
+      ],
+      "abstract": "This paper estimates the causal effects of Medicare on mortality rates and life expectancy among the program’s early recipients. We construct a new dataset of more than 26 million white individuals from the 1940 census who are linked to a death record through the FamilySearch Family Tree. We use Medicare’s introduction in 1966 to identify its effects on mortality rates for cohorts born between 1885 and 1915 using two pre-specified reduced-form designs: an interrupted time series and a staggered difference-in-differences. We combine short-run reduced-form estimates with a model of cohort mortality to estimate Medicare’s effects on life expectancy for a subset of these cohorts. We then use the model to investigate mechanisms and evaluate counterfactual eligibility ages. For white men, Medicare’s mortality reductions start small and grow with years of exposure to the program, increasing life expectancy at age 65 by an average of 0.58-1.64 years. Mortality reductions are larger for less-educated men but similar for high- and low-income men. The effects for white women are not robust across methods and specifications. In our counterfactual exercises, we estimate that Medicare eligibility at younger (older) ages could result in significant increases (decreases) in life expectancy.",
+      "publication_date": "2026-11-30",
+      "source": "NBER Working Papers",
+      "source_type": "working_paper",
+      "doi": "",
+      "url": "https://www.nber.org/papers/w36074#fromrss",
+      "topics": [
+        "longevity_mortality",
+        "health_retirement"
+      ],
+      "concepts": [],
+      "matched_by": "nber_rss",
+      "added_date": "2026-11-30"
+    },
+    {
       "id": "nber_w36042",
       "title": "The Effects of Private Plan Subsidies on Enrollment: Evidence from Medicare Advantage",
       "authors": [
@@ -212,7 +251,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35990",
@@ -323,7 +362,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35936",
@@ -514,7 +553,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7223364794",
@@ -565,7 +604,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7223240599",
@@ -612,7 +651,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7223186675",
@@ -659,7 +698,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7223120056",
@@ -702,7 +741,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35876",
@@ -874,7 +913,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35791",
@@ -974,7 +1013,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7112995595",
@@ -1023,7 +1062,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7214584790",
@@ -1074,7 +1113,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35771",
@@ -1274,7 +1313,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7213456135",
@@ -1322,7 +1361,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35693",
@@ -1416,7 +1455,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35664",
@@ -1532,7 +1571,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35600",
@@ -1701,7 +1740,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35574",
@@ -1872,7 +1911,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7171724687",
@@ -1924,7 +1963,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35441",
@@ -2181,7 +2220,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35430",
@@ -2495,7 +2534,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7168249942",
@@ -2538,7 +2577,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7168162437",
@@ -2594,7 +2633,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35396",
@@ -2706,7 +2745,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7172277234",
@@ -2857,7 +2896,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7165660871",
@@ -2904,7 +2943,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35323",
@@ -3079,7 +3118,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35280",
@@ -3194,7 +3233,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W4407850825",
@@ -3304,7 +3343,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7162023839",
@@ -3355,7 +3394,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35173",
@@ -3471,7 +3510,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35145",
@@ -3727,7 +3766,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7160173250",
@@ -3770,7 +3809,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7160076895",
@@ -3818,7 +3857,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7160064659",
@@ -3870,7 +3909,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7160037262",
@@ -3917,7 +3956,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7160040194",
@@ -3976,7 +4015,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w35082",
@@ -4208,7 +4247,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7140275549",
@@ -4251,7 +4290,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "nber_w34966",
@@ -4394,7 +4433,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W4389472826",
@@ -4438,7 +4477,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7131390878",
@@ -4486,14 +4525,14 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7130643125",
       "title": "Lagged-price reimbursement contracts: The impact of medicare Part B on pharmaceutical price growth",
       "authors": [
         {
-          "name": "Angelique Acquatella",
+          "name": "Angélique Acquatella",
           "affiliation": "Toulouse School of Economics"
         },
         {
@@ -4537,7 +4576,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7165682263",
@@ -4576,7 +4615,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7127647932",
@@ -4631,7 +4670,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7127639882",
@@ -4684,7 +4723,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7128549714",
@@ -4711,7 +4750,7 @@
           "affiliation": "National Bureau of Economic Research"
         },
         {
-          "name": "James Roberts",
+          "name": "James W. Roberts",
           "affiliation": "National Bureau of Economic Research"
         }
       ],
@@ -4747,7 +4786,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7127592864",
@@ -4798,7 +4837,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7127622621",
@@ -4841,7 +4880,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7128534083",
@@ -4947,7 +4986,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7126120302",
@@ -4998,7 +5037,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7125009254",
@@ -5053,7 +5092,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7119008759",
@@ -5104,7 +5143,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7125736606",
@@ -5147,7 +5186,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W1504388888",
@@ -5764,7 +5803,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7116980467",
@@ -5812,7 +5851,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W4416952202",
@@ -5859,7 +5898,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-29"
+      "added_date": "2026-11-30"
     },
     {
       "id": "W7117554262",
@@ -6188,11 +6227,11 @@
     }
   ],
   "meta": {
-    "last_updated": "2026-11-29T18:56:18Z",
-    "paper_count": 153,
+    "last_updated": "2026-11-30T23:48:01Z",
+    "paper_count": 154,
     "date_range": {
       "from": "2025-12-01",
-      "to": "2026-11-29"
+      "to": "2026-11-30"
     }
   }
 }
