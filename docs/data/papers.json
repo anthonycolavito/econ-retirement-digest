@@ -26,7 +26,7 @@
         }
       ],
       "abstract": "This paper estimates the causal effects of Medicare on mortality rates and life expectancy among the program’s early recipients. We construct a new dataset of more than 26 million white individuals from the 1940 census who are linked to a death record through the FamilySearch Family Tree. We use Medicare’s introduction in 1966 to identify its effects on mortality rates for cohorts born between 1885 and 1915 using two pre-specified reduced-form designs: an interrupted time series and a staggered difference-in-differences. We combine short-run reduced-form estimates with a model of cohort mortality to estimate Medicare’s effects on life expectancy for a subset of these cohorts. We then use the model to investigate mechanisms and evaluate counterfactual eligibility ages. For white men, Medicare’s mortality reductions start small and grow with years of exposure to the program, increasing life expectancy at age 65 by an average of 0.58-1.64 years. Mortality reductions are larger for less-educated men but similar for high- and low-income men. The effects for white women are not robust across methods and specifications. In our counterfactual exercises, we estimate that Medicare eligibility at younger (older) ages could result in significant increases (decreases) in life expectancy.",
-      "publication_date": "2026-11-30",
+      "publication_date": "2026-12-02",
       "source": "NBER Working Papers",
       "source_type": "working_paper",
       "doi": "",
@@ -37,7 +37,7 @@
       ],
       "concepts": [],
       "matched_by": "nber_rss",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w36042",
@@ -251,7 +251,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35990",
@@ -362,7 +362,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35936",
@@ -553,7 +553,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7223364794",
@@ -604,7 +604,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7223240599",
@@ -651,7 +651,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7223186675",
@@ -698,7 +698,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7223120056",
@@ -741,7 +741,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35876",
@@ -913,7 +913,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35791",
@@ -1013,7 +1013,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7112995595",
@@ -1062,7 +1062,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7214584790",
@@ -1113,7 +1113,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35771",
@@ -1313,7 +1313,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7213456135",
@@ -1361,7 +1361,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35693",
@@ -1455,7 +1455,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35664",
@@ -1571,7 +1571,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35600",
@@ -1740,7 +1740,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35574",
@@ -1911,7 +1911,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7171724687",
@@ -1963,7 +1963,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35441",
@@ -2220,7 +2220,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35430",
@@ -2534,7 +2534,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7168249942",
@@ -2577,7 +2577,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7168162437",
@@ -2633,7 +2633,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35396",
@@ -2745,7 +2745,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7172277234",
@@ -2896,7 +2896,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7165660871",
@@ -2943,7 +2943,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35323",
@@ -3118,7 +3118,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35280",
@@ -3233,7 +3233,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W4407850825",
@@ -3343,7 +3343,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7162023839",
@@ -3394,7 +3394,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35173",
@@ -3510,7 +3510,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35145",
@@ -3766,7 +3766,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7160173250",
@@ -3809,7 +3809,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7160076895",
@@ -3857,7 +3857,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7160064659",
@@ -3909,7 +3909,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7160037262",
@@ -3956,7 +3956,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7160040194",
@@ -4015,7 +4015,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w35082",
@@ -4247,7 +4247,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7140275549",
@@ -4290,7 +4290,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "nber_w34966",
@@ -4433,7 +4433,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W4389472826",
@@ -4477,7 +4477,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7131390878",
@@ -4525,7 +4525,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7130643125",
@@ -4576,7 +4576,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7165682263",
@@ -4615,7 +4615,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7127647932",
@@ -4670,7 +4670,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7127639882",
@@ -4723,7 +4723,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7128549714",
@@ -4786,7 +4786,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7127592864",
@@ -4837,7 +4837,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7127622621",
@@ -4880,7 +4880,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7128534083",
@@ -4986,7 +4986,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7126120302",
@@ -5037,7 +5037,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7125009254",
@@ -5092,7 +5092,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7119008759",
@@ -5143,7 +5143,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7125736606",
@@ -5186,7 +5186,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W1504388888",
@@ -5803,7 +5803,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W7116980467",
@@ -5851,7 +5851,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
+      "added_date": "2026-12-02"
     },
     {
       "id": "W4416952202",
@@ -5898,340 +5898,15 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-11-30"
-    },
-    {
-      "id": "W7117554262",
-      "title": "New Keynesian Economics with Household and Firm Heterogeneity",
-      "authors": [
-        {
-          "name": "Thomas Winberry",
-          "affiliation": "University of Pennsylvania"
-        },
-        {
-          "name": "Adrien Auclert",
-          "affiliation": "Stanford University"
-        },
-        {
-          "name": "Matthew Rognlie",
-          "affiliation": "Northwestern University"
-        },
-        {
-          "name": "Ludwig Straub",
-          "affiliation": "Harvard University"
-        }
-      ],
-      "abstract": "Over the past decade, the Heterogeneous-Agent New Keynesian (HANK) literature has shown that household heterogeneity matters for the transmission of monetary and fiscal policy. Drawing on lessons from this literature, we provide a framework for incorporating firm heterogeneity into HANK.Household models use precautionary savings and borrowing constraints to rationalize the high average marginal propensities to consume (MPCs) estimated in empirical work, and these high MPCs activate new transmission channels through after-tax-and-transfer income. Likewise, we develop a benchmark heterogeneous-firm model in which financial frictions can generate high average marginal propensities to invest (MPIs), activating analogous channels through after-taxand-transfer cash flows. However, unlike for MPCs, we do not have a consensus set of credible estimates of the MPI distribution for a broad sample of firms. We therefore survey the choices that shape the MPI distribution, and so the strength of new policy transmission channels, within models.",
-      "publication_date": "2025-12-01",
-      "source": "National Bureau of Economic Research",
-      "source_type": "working_paper",
-      "doi": "10.3386/w34611",
-      "url": "https://doi.org/10.3386/w34611",
-      "topics": [
-        "consumption_savings"
-      ],
-      "concepts": [
-        {
-          "name": "Economics",
-          "score": 0.766
-        },
-        {
-          "name": "Keynesian economics",
-          "score": 0.393
-        },
-        {
-          "name": "New Keynesian economics",
-          "score": 0.324
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-11-29"
-    },
-    {
-      "id": "W4417344502",
-      "title": "Financializing the Professions: The Rise of Private Equity in Accounting",
-      "authors": [
-        {
-          "name": "Inna Abramova",
-          "affiliation": "London Business School"
-        },
-        {
-          "name": "John Manuel Barrios",
-          "affiliation": "National Bureau of Economic Research"
-        }
-      ],
-      "abstract": "Private equity (PE) has moved rapidly into professional services, yet its impact on accounting, where licensing regimes, reputational capital, and partnership governance traditionally limit external ownership, remains poorly understood. We examine how PE ownership alters the organization and market structure of accounting firms using data from 1999-2024 that link more than 3,600 PE transactions to detailed information on mergers and acquisitions (M&A), labor markets, and audit pricing.PE investment increases sharply after 2020 and extends to both CPAlicensed audit firms and non-CPA advisory practices, with most activity in large mid-tier PCAOBregistered firms. After PE entry, firms grow faster: non-audit revenues rise, employment expands, and cross-state M&A accelerates, consistent with platform-building and consolidation. These adjustments have market-level implications.PE investment raises labor-market concentration in key accounting occupations and drives up ERISA audit fees in a standardized setting, as confirmed by a synthetic difference-in-differences design. Our results reveal a key tension at the core of professions: preserving independence and competition in a market increasingly driven by financial capital.",
-      "publication_date": "2025-12-01",
-      "source": "National Bureau of Economic Research",
-      "source_type": "working_paper",
-      "doi": "10.3386/w34575",
-      "url": "https://doi.org/10.3386/w34575",
-      "topics": [
-        "private_pensions"
-      ],
-      "concepts": [
-        {
-          "name": "Business",
-          "score": 0.633
-        },
-        {
-          "name": "Private equity",
-          "score": 0.522
-        },
-        {
-          "name": "Accounting",
-          "score": 0.513
-        },
-        {
-          "name": "Private equity fund",
-          "score": 0.454
-        },
-        {
-          "name": "Finance",
-          "score": 0.413
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-11-29"
-    },
-    {
-      "id": "W4417138600",
-      "title": "The Effect of Paid Sick Leave Mandates on Individuals with Disabilities: Evidence from Social Security Disability Claims",
-      "authors": [
-        {
-          "name": "Anwar Assamidanov",
-          "affiliation": "University of California, Irvine"
-        },
-        {
-          "name": "Dhaval Dave",
-          "affiliation": "National Bureau of Economic Research"
-        },
-        {
-          "name": "Jooyoung Kim",
-          "affiliation": "San Diego State University"
-        },
-        {
-          "name": "Brandy J. Lipton",
-          "affiliation": "University of California, Irvine"
-        },
-        {
-          "name": "Xuechao Qian",
-          "affiliation": "Ball State University"
-        },
-        {
-          "name": "Joseph J. Sabia",
-          "affiliation": "San Diego State University"
-        }
-      ],
-      "abstract": "Paid sick leave mandates (PSLs), which have been adopted by 18 states and the District of Columbia, require employers to provide regular wages when workers take short-term leave for their own or a family member's medical needs.This study is the first to explore the effects of PSL adoption on participation in the Supplemental Security Income (SSI) and Social Security Disability Insurance (SSDI) programs, as well as the health of persons with disabilities.We find that statewide PSLs are associated with a 6-9 percent increase in initial claims for SSI and joint SSI/SSDI benefits.These applications translate to an increase in beneficiaries, strongest among children under age 18.An exploration of the primary mechanisms likely underlying this result reveals PSL-induced (1) increases in time spent offering informal caregiving of those with disabilities, which may reduce the costs of applying to SS(D)I programs, and (2) increases in health care utilization among children with disabilities.Evidence for negative work hours effects of PSLs is weaker, concentrated among spouses of persons with disabilities.Finally, we find that PSL mandates lead to modest improvements in health among both children and adults with disabilities.",
-      "publication_date": "2025-12-01",
-      "source": "National Bureau of Economic Research",
-      "source_type": "working_paper",
-      "doi": "10.3386/w34542",
-      "url": "https://doi.org/10.3386/w34542",
-      "topics": [
-        "public_pensions",
-        "social_insurance"
-      ],
-      "concepts": [
-        {
-          "name": "Sick leave",
-          "score": 0.688
-        },
-        {
-          "name": "Social security",
-          "score": 0.674
-        },
-        {
-          "name": "Psychology",
-          "score": 0.444
-        },
-        {
-          "name": "Disability benefits",
-          "score": 0.353
-        },
-        {
-          "name": "Entitlement (fair division)",
-          "score": 0.342
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-11-20"
-    },
-    {
-      "id": "W7108223278",
-      "title": "On the Nature of Entrepreneurship",
-      "authors": [
-        {
-          "name": "Anmol Bhandari",
-          "affiliation": "University of Minnesota"
-        },
-        {
-          "name": "Tobey Kass",
-          "affiliation": ""
-        },
-        {
-          "name": "Thomas May",
-          "affiliation": "California State University, Fullerton"
-        },
-        {
-          "name": "Ellen R. McGrattan",
-          "affiliation": "University of Minnesota"
-        },
-        {
-          "name": "Evan Schulz",
-          "affiliation": "Internal Revenue Service"
-        }
-      ],
-      "abstract": "This paper provides insights into the nature of entrepreneurship using a novel panel dataset based on U.S. administrative data from the Internal Revenue Service and the Social Security Administration. These data are used to analyze patterns of income growth and determinants of entrepreneurial choice for a large population of business owners. Earlier studies relying on household survey data have been limited by small samples, short panels, and income top-coding and, as a result, have focused on the typical self-employed individual rather than the typical dollar earned in self-employment. Without these limitations, we find that self-employed individuals have significantly higher average income and steeper income growth profiles than paid-employed peers with similar characteristics. Contrary to the survey evidence, we find a smaller role for non-pecuniary motives in driving entrepreneurial choice, little evidence for high risk factors or liquidity constraints impeding entry, and a positive role for past on-the-job experience to start a business. Across years, we find stable entry and exit rates into self-employment and no decline in the share of entrepreneurs in the population over our sample period, even during the Great Recession. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
-      "publication_date": "2025-12-01",
-      "source": "Journal of Political Economy",
-      "source_type": "journal",
-      "doi": "10.1086/739823",
-      "url": "https://doi.org/10.1086/739823",
-      "topics": [
-        "public_pensions"
-      ],
-      "concepts": [
-        {
-          "name": "Entrepreneurship",
-          "score": 0.855
-        },
-        {
-          "name": "Economics",
-          "score": 0.688
-        },
-        {
-          "name": "Work (physics)",
-          "score": 0.577
-        },
-        {
-          "name": "Market liquidity",
-          "score": 0.577
-        },
-        {
-          "name": "Revenue",
-          "score": 0.513
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-11-10"
-    },
-    {
-      "id": "W4414414795",
-      "title": "Social Security Reforms and Inequality among Older Workers in Spain",
-      "authors": [
-        {
-          "name": "Cristina Bellés‐Obrero",
-          "affiliation": "National Bureau of Economic Research"
-        },
-        {
-          "name": "Manuel Flores Mallo",
-          "affiliation": "Consejo Superior de Investigaciones Científicas"
-        },
-        {
-          "name": "Pilar García‐Gómez",
-          "affiliation": "Erasmus University Rotterdam"
-        },
-        {
-          "name": "Sergi Jiménez‐Martín",
-          "affiliation": "National Bureau of Economic Research"
-        },
-        {
-          "name": "Judit Vall Castelló",
-          "affiliation": ""
-        }
-      ],
-      "abstract": "This chapter studies social security reforms and trends in inequalities among older workers over the last decades in Spain.Its main goal is to analyze the redistributive impact of the various pension reforms on older income inequality.Compared to the rules in 1985, recent pension reforms have led to an average increase on Social Security Wealth of approximately 18,000€ for men and 15,000€ for women.This represents a ten and eight percent increase, respectively.This effect is mostly driven by the mechanical or direct effect (e.g. via benefit adjustments), while changes in retirement probability (secondary or behavioral effect) are close to zero.Furthermore, we find striking differences across income quartiles, for both men and women.In both cases, there is a clear income gradient, where the richest quartile has benefitted the most with an increase close to twenty percent, or over €50,000, for both men and women.Conversely, the change for the poorest income quartile for men and the two poorest income quartiles for women is close to zero or even slightly negative.This is likely due to the effect of minimum benefits (that mark the generosity of the system, see Boldrin et al, 1999) that automatically absorb any other effect for low-income individuals.",
-      "publication_date": "2025-12-01",
-      "source": "National Bureau of Economic Research",
-      "source_type": "working_paper",
-      "doi": "10.3386/w34577",
-      "url": "https://doi.org/10.3386/w34577",
-      "topics": [
-        "public_pensions",
-        "retirement_decisions",
-        "private_pensions"
-      ],
-      "concepts": [
-        {
-          "name": "Social security",
-          "score": 0.746
-        },
-        {
-          "name": "Inequality",
-          "score": 0.679
-        },
-        {
-          "name": "Social inequality",
-          "score": 0.507
-        },
-        {
-          "name": "Economics",
-          "score": 0.491
-        },
-        {
-          "name": "Pension",
-          "score": 0.45
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-11-09"
-    },
-    {
-      "id": "W4417344531",
-      "title": "Overlapping Policy Interventions: Evidence from Home Health",
-      "authors": [
-        {
-          "name": "Liran Einav B",
-          "affiliation": "National Bureau of Economic Research"
-        },
-        {
-          "name": "Amy N. Finkelstein",
-          "affiliation": "National Bureau of Economic Research"
-        },
-        {
-          "name": "Yunan Ji",
-          "affiliation": "Georgetown University"
-        },
-        {
-          "name": "Neale Mahoney",
-          "affiliation": "Stanford University"
-        }
-      ],
-      "abstract": "Governments often concurrently deploy multiple policy instruments to tackle a common objective, yet researchers typically analyze each policy's impacts independently.We study interactions across policies and their implications within the context of efforts to reduce Medicare-financed home health services.We consider two geographically targeted policies: strike force prosecutions of suspected fraud and moratoria on the entry of new home health agencies.Depending on location and time, we observe either both, one, or neither policy in place.Individually, each policy reduced home health use substantially, and was well-targeted to places with higher treatment effects.Although we estimate only a modest interaction between the two policies, we find that optimally allocating them across the areas that received at least one policy could have increased their total impact by about 20% relative to the observed placement.Our exercise highlights the potential gains from coordination across different policy instruments pursuing similar objectives.",
-      "publication_date": "2025-12-01",
-      "source": "National Bureau of Economic Research",
-      "source_type": "working_paper",
-      "doi": "10.3386/w34554",
-      "url": "https://doi.org/10.3386/w34554",
-      "topics": [
-        "health_retirement"
-      ],
-      "concepts": [
-        {
-          "name": "Business",
-          "score": 0.461
-        },
-        {
-          "name": "Economic growth",
-          "score": 0.342
-        },
-        {
-          "name": "Government (linguistics)",
-          "score": 0.34
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-11-06"
+      "added_date": "2026-12-02"
     }
   ],
   "meta": {
-    "last_updated": "2026-11-30T23:48:01Z",
-    "paper_count": 154,
+    "last_updated": "2026-12-02T08:20:41Z",
+    "paper_count": 148,
     "date_range": {
-      "from": "2025-12-01",
-      "to": "2026-11-30"
+      "from": "2025-12-03",
+      "to": "2026-12-02"
     }
   }
 }
