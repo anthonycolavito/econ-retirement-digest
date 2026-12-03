@@ -26,7 +26,7 @@
         }
       ],
       "abstract": "This paper estimates the causal effects of Medicare on mortality rates and life expectancy among the program’s early recipients. We construct a new dataset of more than 26 million white individuals from the 1940 census who are linked to a death record through the FamilySearch Family Tree. We use Medicare’s introduction in 1966 to identify its effects on mortality rates for cohorts born between 1885 and 1915 using two pre-specified reduced-form designs: an interrupted time series and a staggered difference-in-differences. We combine short-run reduced-form estimates with a model of cohort mortality to estimate Medicare’s effects on life expectancy for a subset of these cohorts. We then use the model to investigate mechanisms and evaluate counterfactual eligibility ages. For white men, Medicare’s mortality reductions start small and grow with years of exposure to the program, increasing life expectancy at age 65 by an average of 0.58-1.64 years. Mortality reductions are larger for less-educated men but similar for high- and low-income men. The effects for white women are not robust across methods and specifications. In our counterfactual exercises, we estimate that Medicare eligibility at younger (older) ages could result in significant increases (decreases) in life expectancy.",
-      "publication_date": "2026-12-02",
+      "publication_date": "2026-12-03",
       "source": "NBER Working Papers",
       "source_type": "working_paper",
       "doi": "",
@@ -37,7 +37,58 @@
       ],
       "concepts": [],
       "matched_by": "nber_rss",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
+    },
+    {
+      "id": "W7241973129",
+      "title": "Predictably Unpredictable Inspections",
+      "authors": [
+        {
+          "name": "Ashvin D. Gandhi",
+          "affiliation": "National Bureau of Economic Research"
+        },
+        {
+          "name": "Andrew R. Olenski",
+          "affiliation": "National Bureau of Economic Research"
+        },
+        {
+          "name": "Maggie Shi",
+          "affiliation": "National Bureau of Economic Research"
+        }
+      ],
+      "abstract": "Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictability induces as much additional effort as increasing inspection frequency by 10 percent, with minimal loss of informational value. (JEL D82, D83, I11, I18, L84, L88)",
+      "publication_date": "2026-12-01",
+      "source": "American Economic Review",
+      "source_type": "journal",
+      "doi": "10.1257/aer.20251956",
+      "url": "https://doi.org/10.1257/aer.20251956",
+      "topics": [
+        "health_retirement"
+      ],
+      "concepts": [
+        {
+          "name": "Predictability",
+          "score": 0.687
+        },
+        {
+          "name": "Business",
+          "score": 0.493
+        },
+        {
+          "name": "Risk analysis (engineering)",
+          "score": 0.432
+        },
+        {
+          "name": "Computer science",
+          "score": 0.418
+        },
+        {
+          "name": "Operations management",
+          "score": 0.384
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w36042",
@@ -251,7 +302,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35990",
@@ -362,7 +413,54 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
+    },
+    {
+      "id": "W4401872879",
+      "title": "Do Tax Deferred Accounts Improve Lifecycle Savings? Experimental Evidence",
+      "authors": [
+        {
+          "name": "John Fitzgerald Duffy",
+          "affiliation": "University of California, Irvine"
+        },
+        {
+          "name": "Yue Li",
+          "affiliation": "University at Albany, State University of New York"
+        }
+      ],
+      "abstract": "In an individual decision-making experiment, we investigate the impact of Tax Deferred Accounts (TDAs). We design six treatments to study various channels through which TDAs may affect decisions. Across both student and MTurk samples, we consistently find that TDAs significantly increase retirement wealth compared to environments with only one nontax advantaged, liquid savings account. This increase is primarily explained by the requirement of making retirement savings decisions precede consumption decisions. Educating participants by providing a tax calculator has minimal effects. Our results highlight the effectiveness of TDAs in enhancing retirement preparedness and the significance of the order of consumption/savings decisions.",
+      "publication_date": "2026-11-01",
+      "source": "The Review of Economics and Statistics",
+      "source_type": "journal",
+      "doi": "10.1162/rest_a_01475",
+      "url": "https://doi.org/10.1162/rest_a_01475",
+      "topics": [
+        "consumption_savings"
+      ],
+      "concepts": [
+        {
+          "name": "Consumption (sociology)",
+          "score": 0.595
+        },
+        {
+          "name": "Preparedness",
+          "score": 0.539
+        },
+        {
+          "name": "Order (exchange)",
+          "score": 0.502
+        },
+        {
+          "name": "Economics",
+          "score": 0.423
+        },
+        {
+          "name": "Public economics",
+          "score": 0.414
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35936",
@@ -553,7 +651,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7223364794",
@@ -604,7 +702,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7223240599",
@@ -651,7 +749,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7223186675",
@@ -698,7 +796,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7223120056",
@@ -741,7 +839,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35876",
@@ -799,6 +897,37 @@
       "concepts": [],
       "matched_by": "nber_rss",
       "added_date": "2026-10-17"
+    },
+    {
+      "id": "W4404692283",
+      "title": "Exploitative Contracting in a Life Cycle Savings Model",
+      "authors": [
+        {
+          "name": "Tomasz Sulka",
+          "affiliation": "Heinrich Heine University Düsseldorf"
+        }
+      ],
+      "abstract": "This paper analyzes the interaction between a present-biased saver and profit-maximizing financial providers. Using a tractable theoretical model, I find that a naive present-biased agent selects an “inefficiently cheap” (low-yield, low-fee) contract when the income effect of an interest rate change is sufficiently strong, and an “inefficiently expensive” (high-yield, high-fee) contract otherwise. Subsequently, I embed the contract choice in a calibrated life-cycle model. Given the extent of present bias, exploitative contracting reduces the naive agent’s pension wealth by 8%, lowering expected annual consumption in retirement by 3%. The associated loss of consumer welfare corresponds to 0.23% of annual consumption.",
+      "publication_date": "2026-10-13",
+      "source": "The Review of Economics and Statistics",
+      "source_type": "journal",
+      "doi": "10.1162/rest_a_01540",
+      "url": "https://doi.org/10.1162/rest_a_01540",
+      "topics": [
+        "consumption_savings"
+      ],
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.539
+        },
+        {
+          "name": "Econometrics",
+          "score": 0.379
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35849",
@@ -913,7 +1042,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35791",
@@ -1013,7 +1142,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7112995595",
@@ -1062,7 +1191,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7214584790",
@@ -1113,7 +1242,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35771",
@@ -1313,7 +1442,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7213456135",
@@ -1361,7 +1490,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35693",
@@ -1455,7 +1584,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35664",
@@ -1571,7 +1700,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35600",
@@ -1740,7 +1869,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35574",
@@ -1911,7 +2040,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7171724687",
@@ -1963,7 +2092,50 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
+    },
+    {
+      "id": "W3137241514",
+      "title": "Employer perceptions of older workers – surveys from 2019 and 2006",
+      "authors": [
+        {
+          "name": "Alicia Haydock Munnell",
+          "affiliation": "Boston College"
+        },
+        {
+          "name": "Gal Wettstein",
+          "affiliation": "Boston College"
+        }
+      ],
+      "abstract": "This paper reports on a 2019 survey of employer perceptions of the productivity, costs, and net value of older workers relative to younger ones, replicating a similar 2006 effort. The key result of the 2019 survey is that older workers have good prospects for extending their careers. Although older workers are seen as costlier, they are also seen as more productive. Overall, the overwhelming majority of employers said older workers were ‘as attractive’ or ‘more attractive’ than younger workers. The main finding from a comparison of the 2019 and 2006 results is an improvement in employer perceptions of support workers.",
+      "publication_date": "2026-07-28",
+      "source": "Journal of Pensions Economics and Finance",
+      "source_type": "journal",
+      "doi": "10.1017/s1474747226100183",
+      "url": "https://doi.org/10.1017/s1474747226100183",
+      "topics": [
+        "retirement_decisions"
+      ],
+      "concepts": [
+        {
+          "name": "Perception",
+          "score": 0.518
+        },
+        {
+          "name": "Psychology",
+          "score": 0.45
+        },
+        {
+          "name": "Demographic economics",
+          "score": 0.415
+        },
+        {
+          "name": "Business",
+          "score": 0.339
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35441",
@@ -2220,7 +2392,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35430",
@@ -2534,7 +2706,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7168249942",
@@ -2577,7 +2749,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7168162437",
@@ -2633,7 +2805,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35396",
@@ -2745,7 +2917,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7172277234",
@@ -2852,6 +3024,49 @@
       "added_date": "2026-06-28"
     },
     {
+      "id": "W3202897777",
+      "title": "The Welfare Economics of Reference Dependence",
+      "authors": [
+        {
+          "name": "Daniel Reck",
+          "affiliation": "University of Maryland, College Park"
+        },
+        {
+          "name": "Arthur Seibold",
+          "affiliation": "Ludwig-Maximilians-Universität München"
+        }
+      ],
+      "abstract": "We analyze welfare under reference-dependent preferences. We decompose the first-order welfare effects of reference point and price changes into direct and behavioral effects. The sign of these effects depends on the form of reference-dependent payoffs; which effects are welfare relevant depends on whether reference dependence reflects a bias. We characterize corresponding social welfare effects in terms of estimable reduced-form parameters and normative judgments. We apply our framework to reference dependence in German workers’ retirement decisions. We find positive welfare effects of local increases in the normal retirement age (NRA) but ambiguous effects of financial incentives to postpone retirement. (JEL D91, H55, J26, J32)",
+      "publication_date": "2026-06-26",
+      "source": "American Economic Journal Applied Economics",
+      "source_type": "journal",
+      "doi": "10.1257/app.20240203",
+      "url": "https://doi.org/10.1257/app.20240203",
+      "topics": [
+        "retirement_decisions"
+      ],
+      "concepts": [
+        {
+          "name": "Economics",
+          "score": 0.527
+        },
+        {
+          "name": "Welfare",
+          "score": 0.474
+        },
+        {
+          "name": "Public economics",
+          "score": 0.422
+        },
+        {
+          "name": "Econometrics",
+          "score": 0.321
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-03"
+    },
+    {
       "id": "W7166167703",
       "title": "Dominated Pension Investments: The Role of Search Frictions and Unawareness",
       "authors": [
@@ -2896,7 +3111,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7165660871",
@@ -2943,7 +3158,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35323",
@@ -3118,7 +3333,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35280",
@@ -3233,7 +3448,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W4407850825",
@@ -3343,7 +3558,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7162023839",
@@ -3394,7 +3609,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35173",
@@ -3510,7 +3725,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35145",
@@ -3766,7 +3981,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7160173250",
@@ -3809,7 +4024,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7160076895",
@@ -3857,7 +4072,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7160064659",
@@ -3909,7 +4124,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7160037262",
@@ -3956,7 +4171,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7160040194",
@@ -4015,7 +4230,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w35082",
@@ -4247,7 +4462,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7140275549",
@@ -4290,7 +4505,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "nber_w34966",
@@ -4433,7 +4648,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W4389472826",
@@ -4477,7 +4692,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7131390878",
@@ -4525,7 +4740,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7130643125",
@@ -4576,7 +4791,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7165682263",
@@ -4615,7 +4830,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7127647932",
@@ -4670,7 +4885,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7127639882",
@@ -4723,7 +4938,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7128549714",
@@ -4786,7 +5001,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7127592864",
@@ -4837,7 +5052,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7127622621",
@@ -4880,7 +5095,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7128534083",
@@ -4986,7 +5201,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7126120302",
@@ -5037,7 +5252,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7125009254",
@@ -5092,7 +5307,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7119008759",
@@ -5143,7 +5358,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7125736606",
@@ -5186,7 +5401,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W1504388888",
@@ -5803,7 +6018,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W7116980467",
@@ -5851,7 +6066,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     },
     {
       "id": "W4416952202",
@@ -5898,15 +6113,15 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-02"
+      "added_date": "2026-12-03"
     }
   ],
   "meta": {
-    "last_updated": "2026-12-02T08:20:41Z",
-    "paper_count": 148,
+    "last_updated": "2026-12-03T12:59:05Z",
+    "paper_count": 153,
     "date_range": {
       "from": "2025-12-03",
-      "to": "2026-12-02"
+      "to": "2026-12-03"
     }
   }
 }
