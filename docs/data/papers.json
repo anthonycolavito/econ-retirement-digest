@@ -1,6 +1,57 @@
 {
   "papers": [
     {
+      "id": "nber_w36089",
+      "title": "Structural Macroeconomics with AI Agents",
+      "authors": [
+        {
+          "name": "Antonio Coppola",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Andreas Schaab",
+          "affiliation": "NBER"
+        }
+      ],
+      "abstract": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an AI agent. We benchmark the resulting estimation against the model’s rational-expectations solution. Frontier language models match standard life-cycle and cross-sectional untargeted moments, while jointly reproducing a set of empirical consumption puzzles that the rational benchmark misses. These include the spending cliff at unemployment-benefit exhaustion, large marginal propensities to consume out of large windfalls, excess sensitivity to anticipated payments, source-dependence of consumption behavior, and widespread pre-retirement withdrawals from retirement accounts. We show that AI agents are able to match these empirical regularities simultaneously in a single calibrated economy disciplined only by static balance-sheet moments, with no parameters or prompts fit to any of the spending responses. We apply the model to evaluate counterfactual reforms to the design of social insurance, a setting where the rational model’s poor empirical fit to the governing empirical moments limits its applicability.",
+      "publication_date": "2026-12-08",
+      "source": "NBER Working Papers",
+      "source_type": "working_paper",
+      "doi": "",
+      "url": "https://www.nber.org/papers/w36089#fromrss",
+      "topics": [
+        "consumption_savings"
+      ],
+      "concepts": [],
+      "matched_by": "nber_rss",
+      "added_date": "2026-12-08"
+    },
+    {
+      "id": "nber_w36100",
+      "title": "Social Security Math and Modeling: A Primer for Economists",
+      "authors": [
+        {
+          "name": "Kent Smetters",
+          "affiliation": "NBER"
+        }
+      ],
+      "abstract": "Renewed interest in Social Security motivates this comprehensive primer for public economists. Topics include accounting metrics, lifetime incidence, microfoundations of macro responses, policy equivalencies, welfare, the role of missing insurance markets, and political economy.\nI show analytically that standard “headline” accounting measures, including the long-run actuarial balance, convey little economic information while less prominent “appendix” measures of open- and closed-group obligations capture transversality and capital effects. Household saving responses to pay-as-you-go (PAYG) financing and reform are algebraically bounded. The classic intergenerational zero-sum result is extended to elastic labor supply. Despite this, I give an example of Pareto-improving privatization as well as a condition ruling out such gains. Without fairly priced private annuities, the disposition of non-annuitized assets at death determines whether PAYG raises or lowers stationary welfare. Common trust fund equity proposals cost future generations more, after adjusting for risk, than raising payroll taxes today.\nA median voter generally supports continuing actuarially unfair PAYG but may selfishly favor efficient education spending on the next generation. Some reforms are not time consistent under standard trigger strategies, so their savings projected today may not materialize.",
+      "publication_date": "2026-12-08",
+      "source": "NBER Working Papers",
+      "source_type": "working_paper",
+      "doi": "",
+      "url": "https://www.nber.org/papers/w36100#fromrss",
+      "topics": [
+        "public_pensions",
+        "consumption_savings",
+        "longevity_mortality",
+        "insurance_markets"
+      ],
+      "concepts": [],
+      "matched_by": "nber_rss",
+      "added_date": "2026-12-08"
+    },
+    {
       "id": "nber_w36074",
       "title": "The Impact of Medicare on Life Expectancy",
       "authors": [
@@ -88,7 +139,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7241659871",
@@ -131,7 +182,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w36042",
@@ -345,7 +396,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35990",
@@ -456,7 +507,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W4401872879",
@@ -503,7 +554,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35936",
@@ -694,7 +745,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7223364794",
@@ -745,7 +796,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7223240599",
@@ -792,7 +843,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7223186675",
@@ -839,7 +890,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7223120056",
@@ -882,7 +933,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35876",
@@ -970,7 +1021,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35849",
@@ -1085,7 +1136,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35791",
@@ -1185,7 +1236,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7112995595",
@@ -1234,7 +1285,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7214584790",
@@ -1285,7 +1336,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35771",
@@ -1485,7 +1536,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7213456135",
@@ -1533,7 +1584,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35693",
@@ -1627,7 +1678,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35664",
@@ -1743,7 +1794,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35600",
@@ -1912,7 +1963,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35574",
@@ -2083,7 +2134,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7171724687",
@@ -2135,7 +2186,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W3137241514",
@@ -2178,7 +2229,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35441",
@@ -2435,7 +2486,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35430",
@@ -2749,7 +2800,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7168249942",
@@ -2792,7 +2843,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7168162437",
@@ -2848,7 +2899,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35396",
@@ -2960,7 +3011,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7172277234",
@@ -3107,7 +3158,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7166167703",
@@ -3154,7 +3205,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7165660871",
@@ -3201,7 +3252,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35323",
@@ -3376,7 +3427,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35280",
@@ -3491,7 +3542,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W4407850825",
@@ -3601,7 +3652,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7162023839",
@@ -3652,7 +3703,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35173",
@@ -3768,7 +3819,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35145",
@@ -4024,7 +4075,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7160173250",
@@ -4067,7 +4118,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7160076895",
@@ -4115,7 +4166,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7160064659",
@@ -4167,7 +4218,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7160037262",
@@ -4214,7 +4265,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7160040194",
@@ -4273,7 +4324,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w35082",
@@ -4505,7 +4556,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7140275549",
@@ -4548,7 +4599,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "nber_w34966",
@@ -4691,7 +4742,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W4389472826",
@@ -4735,7 +4786,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7131390878",
@@ -4783,7 +4834,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7130643125",
@@ -4834,7 +4885,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7165682263",
@@ -4873,7 +4924,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7127647932",
@@ -4928,7 +4979,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7127639882",
@@ -4981,7 +5032,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7128549714",
@@ -5044,50 +5095,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
-    },
-    {
-      "id": "W7127622621",
-      "title": "How Much Would Continued Low Fertility Affect the US Standard of Living?",
-      "authors": [
-        {
-          "name": "David Nathan Weil",
-          "affiliation": "Brown University"
-        }
-      ],
-      "abstract": "I assess the effect of continued sub-replacement fertility on age-adjusted consumption per capita. Channels assessed include transfers from working-age adults to children and the elderly, the effect of the labor force growth rate on required capital investment, sustainability of government debt, the interaction of population size with fixed natural resources (including a clean environment), and the effect of population size on the speed of technological progress. To isolate the effect of low fertility from other ongoing demographic changes, I use simulation models as well as projections from the United Nations and Social Security Administration that vary fertility rates while holding other factors constant. My main finding is that the impact of low fertility is likely to be negative but small. In addition, this negative impact arrives only after a long adjustment period. An increase in fertility back to the replacement rate would lower the standard of living for several decades.",
-      "publication_date": "2026-02-01",
-      "source": "The Journal of Economic Perspectives",
-      "source_type": "journal",
-      "doi": "10.1257/jep.20251462",
-      "url": "https://doi.org/10.1257/jep.20251462",
-      "topics": [
-        "public_pensions"
-      ],
-      "concepts": [
-        {
-          "name": "Fertility",
-          "score": 0.862
-        },
-        {
-          "name": "Total fertility rate",
-          "score": 0.701
-        },
-        {
-          "name": "Economics",
-          "score": 0.646
-        },
-        {
-          "name": "Social security",
-          "score": 0.565
-        },
-        {
-          "name": "Population",
-          "score": 0.526
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7127592864",
@@ -5138,7 +5146,50 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
+    },
+    {
+      "id": "W7127622621",
+      "title": "How Much Would Continued Low Fertility Affect the US Standard of Living?",
+      "authors": [
+        {
+          "name": "David Nathan Weil",
+          "affiliation": "Brown University"
+        }
+      ],
+      "abstract": "I assess the effect of continued sub-replacement fertility on age-adjusted consumption per capita. Channels assessed include transfers from working-age adults to children and the elderly, the effect of the labor force growth rate on required capital investment, sustainability of government debt, the interaction of population size with fixed natural resources (including a clean environment), and the effect of population size on the speed of technological progress. To isolate the effect of low fertility from other ongoing demographic changes, I use simulation models as well as projections from the United Nations and Social Security Administration that vary fertility rates while holding other factors constant. My main finding is that the impact of low fertility is likely to be negative but small. In addition, this negative impact arrives only after a long adjustment period. An increase in fertility back to the replacement rate would lower the standard of living for several decades.",
+      "publication_date": "2026-02-01",
+      "source": "The Journal of Economic Perspectives",
+      "source_type": "journal",
+      "doi": "10.1257/jep.20251462",
+      "url": "https://doi.org/10.1257/jep.20251462",
+      "topics": [
+        "public_pensions"
+      ],
+      "concepts": [
+        {
+          "name": "Fertility",
+          "score": 0.862
+        },
+        {
+          "name": "Total fertility rate",
+          "score": 0.701
+        },
+        {
+          "name": "Economics",
+          "score": 0.646
+        },
+        {
+          "name": "Social security",
+          "score": 0.565
+        },
+        {
+          "name": "Population",
+          "score": 0.526
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7128534083",
@@ -5244,7 +5295,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7126120302",
@@ -5295,7 +5346,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7125009254",
@@ -5350,7 +5401,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7119008759",
@@ -5401,7 +5452,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7125736606",
@@ -5444,7 +5495,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W1504388888",
@@ -6061,7 +6112,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     },
     {
       "id": "W7116980467",
@@ -6109,15 +6160,15 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-06"
+      "added_date": "2026-12-08"
     }
   ],
   "meta": {
-    "last_updated": "2026-12-06T18:57:38Z",
-    "paper_count": 153,
+    "last_updated": "2026-12-08T00:09:17Z",
+    "paper_count": 155,
     "date_range": {
       "from": "2025-12-23",
-      "to": "2026-12-06"
+      "to": "2026-12-08"
     }
   }
 }
