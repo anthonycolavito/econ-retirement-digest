@@ -702,7 +702,7 @@
         },
         {
           "name": "Eugene Choo",
-          "affiliation": "National University of Singapore"
+          "affiliation": "Yale-NUS College"
         },
         {
           "name": "Alfred Galichon",
@@ -2976,7 +2976,7 @@
         },
         {
           "name": "Patrick Veith",
-          "affiliation": "United States Navy"
+          "affiliation": "United States Department of the Navy"
         }
       ],
       "abstract": "We study the influence of workplace peers on a high-stakes, irreversible retirement plan choice. Midcareer U.S. military personnel choose between higher future pension payouts or an immediate bonus plus lower future payouts. With peers defined as those who have locked in their choices and personnel assignment rules ensuring that peer groups are exogenously formed, we capture the causal impact of peers. Greater peer take-up of the bonus, which is difficult to compare to the alternative plan but often extremely costly over one’s lifetime, discourages choosers from selecting the bonus. Peers have special impact within professional, race, and gender groups.",
@@ -3601,15 +3601,15 @@
       "authors": [
         {
           "name": "Anikó Bíró",
-          "affiliation": "Eötvös Loránd University"
+          "affiliation": "ELTE Centre for Economic and Regional Studies"
         },
         {
           "name": "Cecília Hornok",
-          "affiliation": "Eötvös Loránd University"
+          "affiliation": "ELTE Centre for Economic and Regional Studies"
         },
         {
           "name": "Judit Krekó",
-          "affiliation": "Eötvös Loránd University"
+          "affiliation": "ELTE Centre for Economic and Regional Studies"
         },
         {
           "name": "Dániel Prinz",
@@ -3822,6 +3822,32 @@
       "added_date": "2026-12-08"
     },
     {
+      "id": "nber_w35146",
+      "title": "Understanding Medicaid Managed Care: The Procured Competition Model",
+      "authors": [
+        {
+          "name": "Mark Shepard",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Jacob Wallace",
+          "affiliation": "NBER"
+        }
+      ],
+      "abstract": "Medicaid is one of the largest public programs in the United States — providing health insurance to over 75 million low-income Americans — and over three quarters of its enrollees receive care via private “managed care” insurers. In this summary article, we make three central points about the economics of contracting out Medicaid to private insurers. First, the empirical evidence on Medicaid privatization is mixed: contracting out has not meaningfully reduced public costs or improved quality of care. Second, we propose a framework, which we call “procured competition,” to describe the unique structure of Medicaid managed care as a hybrid of public procurement and regulated competition. Third, we discuss the key policy levers across procurement, competition, and consumer choice in this model. Throughout, we highlight open research questions, arguing that the enormous variation in how states design these programs — combined with limited evidence on what works — represents a promising area for high-impact scholarship.",
+      "publication_date": "2026-05-10",
+      "source": "NBER Working Papers",
+      "source_type": "working_paper",
+      "doi": "",
+      "url": "https://www.nber.org/papers/w35146#fromrss",
+      "topics": [
+        "health_retirement"
+      ],
+      "concepts": [],
+      "matched_by": "nber_rss",
+      "added_date": "2026-05-10"
+    },
+    {
       "id": "nber_w35145",
       "title": "The Annuity Puzzle Revisited: Barriers, Behavior, and Policy Paths to Lifetime Income",
       "authors": [
@@ -3863,32 +3889,6 @@
       "topics": [
         "consumption_savings",
         "insurance_markets"
-      ],
-      "concepts": [],
-      "matched_by": "nber_rss",
-      "added_date": "2026-05-10"
-    },
-    {
-      "id": "nber_w35146",
-      "title": "Understanding Medicaid Managed Care: The Procured Competition Model",
-      "authors": [
-        {
-          "name": "Mark Shepard",
-          "affiliation": "NBER"
-        },
-        {
-          "name": "Jacob Wallace",
-          "affiliation": "NBER"
-        }
-      ],
-      "abstract": "Medicaid is one of the largest public programs in the United States — providing health insurance to over 75 million low-income Americans — and over three quarters of its enrollees receive care via private “managed care” insurers. In this summary article, we make three central points about the economics of contracting out Medicaid to private insurers. First, the empirical evidence on Medicaid privatization is mixed: contracting out has not meaningfully reduced public costs or improved quality of care. Second, we propose a framework, which we call “procured competition,” to describe the unique structure of Medicaid managed care as a hybrid of public procurement and regulated competition. Third, we discuss the key policy levers across procurement, competition, and consumer choice in this model. Throughout, we highlight open research questions, arguing that the enormous variation in how states design these programs — combined with limited evidence on what works — represents a promising area for high-impact scholarship.",
-      "publication_date": "2026-05-10",
-      "source": "NBER Working Papers",
-      "source_type": "working_paper",
-      "doi": "",
-      "url": "https://www.nber.org/papers/w35146#fromrss",
-      "topics": [
-        "health_retirement"
       ],
       "concepts": [],
       "matched_by": "nber_rss",
@@ -4794,7 +4794,7 @@
       "authors": [
         {
           "name": "Liran Einav",
-          "affiliation": "Stanford University"
+          "affiliation": "National Bureau of Economic Research"
         },
         {
           "name": "Amy N. Finkelstein",
@@ -5460,7 +5460,7 @@
       "authors": [
         {
           "name": "Ṣebnem Kalemli‐Özcan",
-          "affiliation": "Center for Economic and Policy Research"
+          "affiliation": "National Bureau of Economic Research"
         },
         {
           "name": "Can Soylu",
@@ -6164,7 +6164,7 @@
     }
   ],
   "meta": {
-    "last_updated": "2026-12-08T00:09:17Z",
+    "last_updated": "2026-12-08T22:10:35Z",
     "paper_count": 155,
     "date_range": {
       "from": "2025-12-23",
