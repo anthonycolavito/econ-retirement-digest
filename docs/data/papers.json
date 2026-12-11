@@ -139,7 +139,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7241659871",
@@ -182,7 +182,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w36042",
@@ -396,7 +396,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35990",
@@ -507,7 +507,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W4401872879",
@@ -554,7 +554,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35936",
@@ -745,7 +745,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7223364794",
@@ -796,7 +796,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7223240599",
@@ -804,14 +804,14 @@
       "authors": [
         {
           "name": "Jonathan Gruber A B",
-          "affiliation": "Massachusetts Institute of Technology"
+          "affiliation": "National Bureau of Economic Research"
         },
         {
           "name": "Adam Solomon",
           "affiliation": "New York University"
         }
       ],
-      "abstract": "Intensifying climate change makes protection against natural disaster risk – either through ex ante insurance or ex post aid – a first-order public policy issue. Flood risk protection in the U.S. traditionally featured ex post aid through FEMA and heavily subsidized insurance through the National Flood Insurance Program (NFIP). In an effort to correct subsidy-induced overbuilding and under-mitigation in flood-prone areas, the NFIP recently moved to actuarially fair insurance premiums. But this change has two unintended consequences: a fiscal spillover onto FEMA disaster aid as insurance coverage declines in flood-prone areas, and household exposure to uninsurable reclassification risk from uncertain climate projections. We develop a model of optimal flood insurance that incorporates the static and dynamic tradeoffs of subsidizing premiums. We then use a variety of identification strategies and data to estimate the five key parameters needed to implement this model. We find that the fiscal spillover and reclassification risk protection benefits significantly outweigh the moral hazard costs, and that the optimal subsidy to flood insurance is 51%, comparable to the level of subsidization before the recent reform.",
+      "abstract": "Intensifying climate change makes protection against natural disaster risk—either through ex ante insurance or ex post aid—a first-order public policy issue. Flood risk protection in the United States traditionally featured ex post aid through FEMA and heavily subsidized insurance through the National Flood Insurance Program (NFIP). In an effort to correct subsidy-induced overbuilding and undermitigation in flood-prone areas, the NFIP recently moved to actuarially fair insurance premiums. But this change has two unintended consequences: a fiscal spillover onto FEMA disaster aid as insurance coverage declines in flood-prone areas, and household exposure to uninsurable reclassification risk from uncertain climate projections. We develop a model of optimal flood insurance that incorporates the static and dynamic trade-offs of subsidizing premiums. We use a variety of identification strategies and data to estimate the five key parameters needed to implement this model. We find that the fiscal spillover and reclassification risk protection benefits significantly outweigh the moral hazard costs, and that the optimal subsidy to flood insurance is 51%, comparable to the level of subsidization before the recent reform.",
       "publication_date": "2026-10-22",
       "source": "The Quarterly Journal of Economics",
       "source_type": "journal",
@@ -843,7 +843,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7223186675",
@@ -890,7 +890,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7223120056",
@@ -933,7 +933,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35876",
@@ -1021,7 +1021,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35849",
@@ -1136,7 +1136,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35791",
@@ -1236,7 +1236,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7112995595",
@@ -1285,7 +1285,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7214584790",
@@ -1336,7 +1336,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35771",
@@ -1536,7 +1536,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7213456135",
@@ -1584,7 +1584,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35693",
@@ -1678,7 +1678,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35664",
@@ -1794,7 +1794,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35600",
@@ -1963,7 +1963,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35574",
@@ -2134,7 +2134,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7171724687",
@@ -2186,7 +2186,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W3137241514",
@@ -2229,7 +2229,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35441",
@@ -2486,7 +2486,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35430",
@@ -2800,7 +2800,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7168249942",
@@ -2843,7 +2843,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7168162437",
@@ -2899,7 +2899,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35396",
@@ -3011,7 +3011,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7172277234",
@@ -3158,7 +3158,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7166167703",
@@ -3205,7 +3205,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7165660871",
@@ -3252,7 +3252,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35323",
@@ -3427,7 +3427,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35280",
@@ -3542,7 +3542,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W4407850825",
@@ -3644,7 +3644,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7161946422",
@@ -3703,7 +3703,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35173",
@@ -3819,7 +3819,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35146",
@@ -4075,7 +4075,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7160173250",
@@ -4118,7 +4118,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7160076895",
@@ -4166,7 +4166,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7160064659",
@@ -4218,7 +4218,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7160037262",
@@ -4265,7 +4265,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7160040194",
@@ -4324,7 +4324,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w35082",
@@ -4556,7 +4556,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7140275549",
@@ -4599,7 +4599,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "nber_w34966",
@@ -4742,7 +4742,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W4389472826",
@@ -4786,7 +4786,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7131390878",
@@ -4834,7 +4834,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7130643125",
@@ -4885,7 +4885,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7165682263",
@@ -4924,7 +4924,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7127647932",
@@ -4979,7 +4979,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7127639882",
@@ -5032,7 +5032,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7128549714",
@@ -5095,7 +5095,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7127592864",
@@ -5146,7 +5146,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7127622621",
@@ -5189,7 +5189,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7128534083",
@@ -5295,7 +5295,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7126120302",
@@ -5346,7 +5346,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7125009254",
@@ -5401,7 +5401,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7119008759",
@@ -5452,7 +5452,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7125736606",
@@ -5495,7 +5495,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W1504388888",
@@ -6112,7 +6112,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     },
     {
       "id": "W7116980467",
@@ -6160,11 +6160,11 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-10"
+      "added_date": "2026-12-11"
     }
   ],
   "meta": {
-    "last_updated": "2026-12-10T01:12:47Z",
+    "last_updated": "2026-12-11T04:01:07Z",
     "paper_count": 155,
     "date_range": {
       "from": "2025-12-23",
