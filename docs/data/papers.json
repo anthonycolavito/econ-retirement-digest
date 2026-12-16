@@ -1,6 +1,70 @@
 {
   "papers": [
     {
+      "id": "nber_w36115",
+      "title": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare",
+      "authors": [
+        {
+          "name": "Johanna Catherine Maclean",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Stefan Pichler",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Nicolas R. Ziebarth",
+          "affiliation": "NBER"
+        }
+      ],
+      "abstract": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and 2022. We find substantial crowd-out. The share of jobs with employer-provided paid family leave falls by 4.7 percentage points, or 30% of its pre-reform level of 15.6%. Paid personal leave and paid vacation decline by 7.3 and 4.0 percentage points, respectively. Medium-sized firms drive these effects. In contrast, we find little evidence that employers cut short- or long-term disability insurance, and no significant effects on wages, hours worked, or hours of paid leave. In a sufficient-statistics framework, we calibrate the risks of becoming a parent and of a severe health shock, as well as leave durations, with 2024 Current Population Survey and state administrative data. Public PFML provides expected benefits of $354 per worker-year, while crowd-out of private paid time off costs $154. PFML increases welfare as long as employees value a dollar of public benefits by at least $1.14. Without crowd-out, this threshold would be $0.70.",
+      "publication_date": "2026-12-16",
+      "source": "NBER Working Papers",
+      "source_type": "working_paper",
+      "doi": "",
+      "url": "https://www.nber.org/papers/w36115#fromrss",
+      "topics": [
+        "social_insurance"
+      ],
+      "concepts": [],
+      "matched_by": "nber_rss",
+      "added_date": "2026-12-16"
+    },
+    {
+      "id": "nber_w36137",
+      "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm",
+      "authors": [
+        {
+          "name": "Emily Cuddy",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Ronja Helénsdotter",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Elisa Jácome",
+          "affiliation": "NBER"
+        },
+        {
+          "name": "Asenat Mantovani",
+          "affiliation": "NBER"
+        }
+      ],
+      "abstract": "Depression and anxiety are among the leading causes of disability worldwide, yet causal evidence on their labor market consequences is scarce. Using Swedish administrative data linking health, social insurance, and employment records, we estimate the labor market costs of severe depression, anxiety, and self-harm. Leveraging the unpredictability in the timing of acute deterioration, we compare individuals hospitalized for these conditions to individuals hospitalized for the same conditions several years later. Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter. Sweden's safety net replaces two-thirds of lost earnings in the first year, but this support fades over time, leaving total income persistently lower. We document that these losses take two forms. Most workers keep their jobs but earn less even after their observed health recovers, consistent with the shock leaving a labor market scar. Workers who lose their jobs, disproportionately those with more severe crises and weaker job protections, remain in treatment and are certified as unable to work. Three quasi-experiments in the sickness insurance system find little role for benefit disincentives, suggesting that continued illness drives the persistent non-employment.",
+      "publication_date": "2026-12-16",
+      "source": "NBER Working Papers",
+      "source_type": "working_paper",
+      "doi": "",
+      "url": "https://www.nber.org/papers/w36137#fromrss",
+      "topics": [
+        "social_insurance"
+      ],
+      "concepts": [],
+      "matched_by": "nber_rss",
+      "added_date": "2026-12-16"
+    },
+    {
       "id": "W7160432585",
       "title": "Capital preservation or pension smoothing? A general framework for collective pension plan designs",
       "authors": [
@@ -5256,7 +5320,7 @@
       "authors": [
         {
           "name": "Paula E. Gobbi",
-          "affiliation": "Université Libre de Bruxelles"
+          "affiliation": "Université libre de Bruxelles"
         },
         {
           "name": "Anne Hannusch",
@@ -6317,11 +6381,11 @@
     }
   ],
   "meta": {
-    "last_updated": "2026-12-16T04:58:05Z",
-    "paper_count": 158,
+    "last_updated": "2026-12-16T20:05:01Z",
+    "paper_count": 160,
     "date_range": {
       "from": "2025-12-23",
-      "to": "2026-12-10"
+      "to": "2026-12-16"
     }
   }
 }
