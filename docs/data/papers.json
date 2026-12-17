@@ -18,7 +18,7 @@
         }
       ],
       "abstract": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and 2022. We find substantial crowd-out. The share of jobs with employer-provided paid family leave falls by 4.7 percentage points, or 30% of its pre-reform level of 15.6%. Paid personal leave and paid vacation decline by 7.3 and 4.0 percentage points, respectively. Medium-sized firms drive these effects. In contrast, we find little evidence that employers cut short- or long-term disability insurance, and no significant effects on wages, hours worked, or hours of paid leave. In a sufficient-statistics framework, we calibrate the risks of becoming a parent and of a severe health shock, as well as leave durations, with 2024 Current Population Survey and state administrative data. Public PFML provides expected benefits of $354 per worker-year, while crowd-out of private paid time off costs $154. PFML increases welfare as long as employees value a dollar of public benefits by at least $1.14. Without crowd-out, this threshold would be $0.70.",
-      "publication_date": "2026-12-16",
+      "publication_date": "2026-12-17",
       "source": "NBER Working Papers",
       "source_type": "working_paper",
       "doi": "",
@@ -28,7 +28,7 @@
       ],
       "concepts": [],
       "matched_by": "nber_rss",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w36137",
@@ -52,7 +52,7 @@
         }
       ],
       "abstract": "Depression and anxiety are among the leading causes of disability worldwide, yet causal evidence on their labor market consequences is scarce. Using Swedish administrative data linking health, social insurance, and employment records, we estimate the labor market costs of severe depression, anxiety, and self-harm. Leveraging the unpredictability in the timing of acute deterioration, we compare individuals hospitalized for these conditions to individuals hospitalized for the same conditions several years later. Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter. Sweden's safety net replaces two-thirds of lost earnings in the first year, but this support fades over time, leaving total income persistently lower. We document that these losses take two forms. Most workers keep their jobs but earn less even after their observed health recovers, consistent with the shock leaving a labor market scar. Workers who lose their jobs, disproportionately those with more severe crises and weaker job protections, remain in treatment and are certified as unable to work. Three quasi-experiments in the sickness insurance system find little role for benefit disincentives, suggesting that continued illness drives the persistent non-employment.",
-      "publication_date": "2026-12-16",
+      "publication_date": "2026-12-17",
       "source": "NBER Working Papers",
       "source_type": "working_paper",
       "doi": "",
@@ -62,7 +62,7 @@
       ],
       "concepts": [],
       "matched_by": "nber_rss",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7160432585",
@@ -117,7 +117,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w36089",
@@ -258,7 +258,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7241659871",
@@ -515,7 +515,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35990",
@@ -626,7 +626,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W4401872879",
@@ -673,7 +673,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35936",
@@ -864,7 +864,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7223364794",
@@ -915,7 +915,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7223240599",
@@ -962,7 +962,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7223186675",
@@ -1009,7 +1009,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7223120056",
@@ -1052,7 +1052,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-12"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35876",
@@ -1140,7 +1140,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35849",
@@ -1255,7 +1255,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35791",
@@ -1355,7 +1355,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7112995595",
@@ -1372,7 +1372,7 @@
       ],
       "abstract": "We investigate the long-term effects of cash assistance on beneficiaries and their children among participants in the Seattle-Denver Income Maintenance Experiment. Treated families in this randomized experiment received thousands of dollars in extra government benefits for three or five years in the 1970s. We match experimental records to Social Security Administration data using a novel algorithm, finding that treatment decreased adults' postexperimental annual earnings by $1,800 and increased their disability benefit applications. Effects were strongest around retirement age; evidence suggests possible occupational mechanisms. In contrast, children experienced no significant effects on earnings or interaction with the disability system. (JEL G51, H55, H75, I32, I38, J12, J14)",
       "publication_date": "2026-09-28",
-      "source": "American Economic Journal Applied Economics",
+      "source": "American Economic Journal: Applied Economics",
       "source_type": "journal",
       "doi": "10.1257/app.20210064",
       "url": "https://doi.org/10.1257/app.20210064",
@@ -1404,7 +1404,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7214584790",
@@ -1425,7 +1425,7 @@
       ],
       "abstract": "We analyze mandatory retirement in Sweden, which eliminates employment protection at age 67. Employment falls by about 10 percent and total average earnings by about 20 percent immediately at age 67. Eight percent of jobs separate immediately due to loss of protection, with effects stemming from jobs with stronger initial employment protection (long tenure, firms subject to “last in, first out” rules), and those in the public sector. We examine the effects on continuing jobs. While wages appear rigid, we uncover novel, sizable intensive-margin hours reductions, resulting in an 8 percent drop in earnings conditional on staying on the job. (JEL J14, J22, J26, J31, J63, K31)",
       "publication_date": "2026-09-28",
-      "source": "American Economic Journal Applied Economics",
+      "source": "American Economic Journal: Applied Economics",
       "source_type": "journal",
       "doi": "10.1257/app.20250414",
       "url": "https://doi.org/10.1257/app.20250414",
@@ -1455,7 +1455,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35771",
@@ -1655,7 +1655,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7213456135",
@@ -1703,7 +1703,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35693",
@@ -1797,7 +1797,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35664",
@@ -1913,7 +1913,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35600",
@@ -2082,7 +2082,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35574",
@@ -2223,7 +2223,7 @@
       ],
       "abstract": "Governments worldwide administer social programs for vulnerable groups, yet many eligible citizens fail to benefit. This paper studies barriers to take-up of an unconditional cash transfer program for poor women in Delhi, India, where only one-third of eligible individuals were enrolled. In a randomized experiment with eligible women, providing program information alone increased applications only among the literate. Adding basic or intensive application assistance, however, raised average application rates by 41 percent and 70 percent, respectively, and expanded access among more vulnerable women. These results suggest that application ordeals can limit take-up by those with high need. (JEL D83, I32, I38, J16, O15)",
       "publication_date": "2026-07-30",
-      "source": "American Economic Journal Economic Policy",
+      "source": "American Economic Journal: Economic Policy",
       "source_type": "journal",
       "doi": "10.1257/pol.20240212",
       "url": "https://doi.org/10.1257/pol.20240212",
@@ -2253,7 +2253,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7171724687",
@@ -2305,7 +2305,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W3137241514",
@@ -2348,7 +2348,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35441",
@@ -2605,7 +2605,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35430",
@@ -2919,7 +2919,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7168249942",
@@ -2962,7 +2962,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7168162437",
@@ -3018,7 +3018,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35396",
@@ -3126,7 +3126,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W4392730713",
@@ -3177,7 +3177,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7172277234",
@@ -3298,7 +3298,7 @@
       ],
       "abstract": "We analyze welfare under reference-dependent preferences. We decompose the first-order welfare effects of reference point and price changes into direct and behavioral effects. The sign of these effects depends on the form of reference-dependent payoffs; which effects are welfare relevant depends on whether reference dependence reflects a bias. We characterize corresponding social welfare effects in terms of estimable reduced-form parameters and normative judgments. We apply our framework to reference dependence in German workers’ retirement decisions. We find positive welfare effects of local increases in the normal retirement age (NRA) but ambiguous effects of financial incentives to postpone retirement. (JEL D91, H55, J26, J32)",
       "publication_date": "2026-06-26",
-      "source": "American Economic Journal Applied Economics",
+      "source": "American Economic Journal: Applied Economics",
       "source_type": "journal",
       "doi": "10.1257/app.20240203",
       "url": "https://doi.org/10.1257/app.20240203",
@@ -3324,7 +3324,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W4399721650",
@@ -3345,7 +3345,7 @@
       ],
       "abstract": "Firms often exploit loopholes in government contracts to boost revenues. The welfare consequences of this behavior depend on how firms use the marginal windfall dollar, yet little evidence exists to guide policymakers. This paper studies how hospitals allocated over $3 billion obtained from gaming a Medicare payment loophole. The average gaming hospital increased both Medicare and total revenue by around 10%, implying large spillovers on other payers. Consistent with theories of organizational behavior, nonprofit hospitals deployed most of the windfall toward operating costs, while for-profits deducted the entire amount off their balance sheet, distributing a substantial portion to executives and shareholders. Accordingly, we detect modest reductions in mortality rates at nonprofits but no changes at for-profits. Our results imply that the consequences of such engineered windfalls vary substantially by hospital ownership.",
       "publication_date": "2026-06-26",
-      "source": "American Economic Journal Applied Economics",
+      "source": "American Economic Journal: Applied Economics",
       "source_type": "journal",
       "doi": "10.1257/app.20240589",
       "url": "https://doi.org/10.1257/app.20240589",
@@ -3375,7 +3375,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7166167703",
@@ -3392,7 +3392,7 @@
       ],
       "abstract": "We conduct a large-scale field experiment in the Swedish pension system to examine to what extent information and search frictions explain dominated high-fee index fund choices. Three findings stand out: (i) Letters that increase awareness of a dominated choice and reduce search costs of finding the dominating alternative improve savers’ investment choices. (ii) While the average effects are positive, a majority of investors are unresponsive to information that essentially removes search costs. The inertia holds across expected gains, rejecting models with fixed adjustment costs. (iii) Lack of awareness and search costs account for at most 45 percent of dominated choices. (JEL C93, D83, G23, G51, G53, J32)",
       "publication_date": "2026-06-26",
-      "source": "American Economic Journal Applied Economics",
+      "source": "American Economic Journal: Applied Economics",
       "source_type": "journal",
       "doi": "10.1257/app.20240153",
       "url": "https://doi.org/10.1257/app.20240153",
@@ -3422,7 +3422,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7165660871",
@@ -3469,7 +3469,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35323",
@@ -3644,7 +3644,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35280",
@@ -3759,7 +3759,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W4407850825",
@@ -3861,7 +3861,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7161946422",
@@ -3920,7 +3920,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35173",
@@ -4036,7 +4036,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35146",
@@ -4292,7 +4292,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7160173250",
@@ -4335,7 +4335,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7160076895",
@@ -4435,7 +4435,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7160037262",
@@ -4482,7 +4482,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7160040194",
@@ -4511,7 +4511,7 @@
       ],
       "abstract": "We examine whether vertical integration of hospitals and skilled nursing facilities (SNFs) could lessen competition by foreclosing rival SNFs’ access to lucrative referrals. We find that it could: Among integrated providers, a 1 percent increase in SNF reimbursement for a given patient discharged from the upstream hospital increases the self-referral rate to the hospital’s downstream SNF(s) by 1.8 percent. We find no evidence of offsetting benefits for patients and payers: These increased self-referrals have an imprecisely estimated zero effect on patient outcomes and Medicare spending. (JEL G34, I11, I13, J14, L14, L22)",
       "publication_date": "2026-04-29",
-      "source": "American Economic Journal Economic Policy",
+      "source": "American Economic Journal: Economic Policy",
       "source_type": "journal",
       "doi": "10.1257/pol.20200892",
       "url": "https://doi.org/10.1257/pol.20200892",
@@ -4541,7 +4541,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w35082",
@@ -4773,7 +4773,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7140275549",
@@ -4816,7 +4816,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "nber_w34966",
@@ -4959,7 +4959,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W4389472826",
@@ -5003,7 +5003,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7131390878",
@@ -5051,7 +5051,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7130643125",
@@ -5102,7 +5102,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7165682263",
@@ -5141,7 +5141,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7127647932",
@@ -5196,7 +5196,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7127639882",
@@ -5312,7 +5312,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7127592864",
@@ -5363,7 +5363,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7127622621",
@@ -5406,7 +5406,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7128534083",
@@ -5512,7 +5512,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7126120302",
@@ -5563,7 +5563,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7125009254",
@@ -5618,7 +5618,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7119008759",
@@ -5669,7 +5669,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7125736606",
@@ -5712,7 +5712,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W1504388888",
@@ -6299,7 +6299,7 @@
       ],
       "abstract": "The pharmaceutical market has experienced a wave of vertical integration between pharmacy benefit managers (PBMs) and insurers in recent years. Using a unique dataset on insurer-PBM contracts, we document increasing vertical integration in Medicare Part D. Next, we evaluate the effects of a large insurer-PBM merger in 2015, assessing the trade-offs of vertical integration—harms to competition on the one hand and improved efficiency on the other. We find premium increases for rival insurers post-merger, consistent with vertically integrated PBMs raising costs through input foreclosure. We find no evidence of benefits to consumers of the merged firm from lower premiums. (JEL G22, G34, I13, I18, L22, L65)",
       "publication_date": "2025-12-29",
-      "source": "American Economic Journal Applied Economics",
+      "source": "American Economic Journal: Applied Economics",
       "source_type": "journal",
       "doi": "10.1257/app.20240011",
       "url": "https://doi.org/10.1257/app.20240011",
@@ -6329,7 +6329,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     },
     {
       "id": "W7116980467",
@@ -6377,15 +6377,15 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-16"
+      "added_date": "2026-12-17"
     }
   ],
   "meta": {
-    "last_updated": "2026-12-16T20:05:01Z",
+    "last_updated": "2026-12-17T16:59:42Z",
     "paper_count": 160,
     "date_range": {
       "from": "2025-12-23",
-      "to": "2026-12-16"
+      "to": "2026-12-17"
     }
   }
 }
