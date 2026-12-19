@@ -18,7 +18,7 @@
         }
       ],
       "abstract": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and 2022. We find substantial crowd-out. The share of jobs with employer-provided paid family leave falls by 4.7 percentage points, or 30% of its pre-reform level of 15.6%. Paid personal leave and paid vacation decline by 7.3 and 4.0 percentage points, respectively. Medium-sized firms drive these effects. In contrast, we find little evidence that employers cut short- or long-term disability insurance, and no significant effects on wages, hours worked, or hours of paid leave. In a sufficient-statistics framework, we calibrate the risks of becoming a parent and of a severe health shock, as well as leave durations, with 2024 Current Population Survey and state administrative data. Public PFML provides expected benefits of $354 per worker-year, while crowd-out of private paid time off costs $154. PFML increases welfare as long as employees value a dollar of public benefits by at least $1.14. Without crowd-out, this threshold would be $0.70.",
-      "publication_date": "2026-12-18",
+      "publication_date": "2026-12-19",
       "source": "NBER Working Papers",
       "source_type": "working_paper",
       "doi": "",
@@ -28,7 +28,7 @@
       ],
       "concepts": [],
       "matched_by": "nber_rss",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w36137",
@@ -52,7 +52,7 @@
         }
       ],
       "abstract": "Depression and anxiety are among the leading causes of disability worldwide, yet causal evidence on their labor market consequences is scarce. Using Swedish administrative data linking health, social insurance, and employment records, we estimate the labor market costs of severe depression, anxiety, and self-harm. Leveraging the unpredictability in the timing of acute deterioration, we compare individuals hospitalized for these conditions to individuals hospitalized for the same conditions several years later. Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter. Sweden's safety net replaces two-thirds of lost earnings in the first year, but this support fades over time, leaving total income persistently lower. We document that these losses take two forms. Most workers keep their jobs but earn less even after their observed health recovers, consistent with the shock leaving a labor market scar. Workers who lose their jobs, disproportionately those with more severe crises and weaker job protections, remain in treatment and are certified as unable to work. Three quasi-experiments in the sickness insurance system find little role for benefit disincentives, suggesting that continued illness drives the persistent non-employment.",
-      "publication_date": "2026-12-18",
+      "publication_date": "2026-12-19",
       "source": "NBER Working Papers",
       "source_type": "working_paper",
       "doi": "",
@@ -62,7 +62,7 @@
       ],
       "concepts": [],
       "matched_by": "nber_rss",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7160432585",
@@ -117,7 +117,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w36089",
@@ -258,7 +258,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7241659871",
@@ -515,7 +515,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35990",
@@ -626,7 +626,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W4401872879",
@@ -673,7 +673,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35936",
@@ -864,7 +864,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7223364794",
@@ -915,7 +915,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7223240599",
@@ -962,7 +962,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7223186675",
@@ -1009,7 +1009,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7223120056",
@@ -1140,7 +1140,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35849",
@@ -1255,7 +1255,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35791",
@@ -1355,7 +1355,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7112995595",
@@ -1404,7 +1404,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7214584790",
@@ -1455,7 +1455,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35771",
@@ -1606,6 +1606,54 @@
       "added_date": "2026-09-20"
     },
     {
+      "id": "W7213456135",
+      "title": "Revisiting the effects of health on retirement expectations",
+      "authors": [
+        {
+          "name": "Aspen Gorry",
+          "affiliation": "Clemson University"
+        },
+        {
+          "name": "Jonathan M. Leganza",
+          "affiliation": "Clemson University"
+        }
+      ],
+      "abstract": "How does health affect retirement expectations? We revisit this question using updated data from the Health and Retirement Study and an event study framework to estimate the causal effects of various health shocks on the self-assessed probabilities of working past older ages. Importantly, recent waves of survey data contain information on expectations for current workers and non-workers, which avoids sample selection issues encountered by previous studies. We find that declines in subjective health status and new diagnoses of objective health conditions decrease the probabilities of working past 62 and 65. Our findings highlight how poor health can cause people to expect to retire before becoming eligible for Social Security and Medicare benefits.",
+      "publication_date": "2026-09-17",
+      "source": "Journal of Pensions Economics and Finance",
+      "source_type": "journal",
+      "doi": "10.1017/s1474747226100195",
+      "url": "https://doi.org/10.1017/s1474747226100195",
+      "topics": [
+        "public_pensions",
+        "health_retirement"
+      ],
+      "concepts": [
+        {
+          "name": "Health and Retirement Study",
+          "score": 0.679
+        },
+        {
+          "name": "Social security",
+          "score": 0.614
+        },
+        {
+          "name": "Actuarial science",
+          "score": 0.544
+        },
+        {
+          "name": "Affect (linguistics)",
+          "score": 0.537
+        },
+        {
+          "name": "Sample (material)",
+          "score": 0.472
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-19"
+    },
+    {
       "id": "W7213451339",
       "title": "Welfare impact of flexible payouts and adverse selection in tontines",
       "authors": [
@@ -1655,55 +1703,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
-    },
-    {
-      "id": "W7213456135",
-      "title": "Revisiting the effects of health on retirement expectations",
-      "authors": [
-        {
-          "name": "Aspen Gorry",
-          "affiliation": "Clemson University"
-        },
-        {
-          "name": "Jonathan M. Leganza",
-          "affiliation": "Clemson University"
-        }
-      ],
-      "abstract": "How does health affect retirement expectations? We revisit this question using updated data from the Health and Retirement Study and an event study framework to estimate the causal effects of various health shocks on the self-assessed probabilities of working past older ages. Importantly, recent waves of survey data contain information on expectations for current workers and non-workers, which avoids sample selection issues encountered by previous studies. We find that declines in subjective health status and new diagnoses of objective health conditions decrease the probabilities of working past 62 and 65. Our findings highlight how poor health can cause people to expect to retire before becoming eligible for Social Security and Medicare benefits.",
-      "publication_date": "2026-09-17",
-      "source": "Journal of Pensions Economics and Finance",
-      "source_type": "journal",
-      "doi": "10.1017/s1474747226100195",
-      "url": "https://doi.org/10.1017/s1474747226100195",
-      "topics": [
-        "public_pensions",
-        "health_retirement"
-      ],
-      "concepts": [
-        {
-          "name": "Health and Retirement Study",
-          "score": 0.679
-        },
-        {
-          "name": "Social security",
-          "score": 0.614
-        },
-        {
-          "name": "Actuarial science",
-          "score": 0.544
-        },
-        {
-          "name": "Affect (linguistics)",
-          "score": 0.537
-        },
-        {
-          "name": "Sample (material)",
-          "score": 0.472
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35693",
@@ -1797,7 +1797,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35664",
@@ -1913,7 +1913,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35600",
@@ -2082,7 +2082,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35574",
@@ -2253,7 +2253,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7171724687",
@@ -2305,7 +2305,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W3137241514",
@@ -2348,7 +2348,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35441",
@@ -2605,7 +2605,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35430",
@@ -2919,7 +2919,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7168249942",
@@ -2962,7 +2962,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7168162437",
@@ -3018,7 +3018,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35396",
@@ -3126,7 +3126,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W4392730713",
@@ -3177,7 +3177,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7172277234",
@@ -3324,7 +3324,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W4399721650",
@@ -3375,7 +3375,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7166167703",
@@ -3422,7 +3422,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7165660871",
@@ -3469,7 +3469,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35323",
@@ -3644,7 +3644,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35280",
@@ -3759,7 +3759,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W4407850825",
@@ -3861,7 +3861,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7161946422",
@@ -3920,7 +3920,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35173",
@@ -4036,7 +4036,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35146",
@@ -4292,7 +4292,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7160173250",
@@ -4335,7 +4335,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7160076895",
@@ -4435,7 +4435,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7160037262",
@@ -4482,7 +4482,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7160040194",
@@ -4541,7 +4541,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w35082",
@@ -4773,7 +4773,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7140275549",
@@ -4816,7 +4816,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "nber_w34966",
@@ -4959,7 +4959,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W4389472826",
@@ -5003,7 +5003,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7131390878",
@@ -5051,7 +5051,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7130643125",
@@ -5102,7 +5102,50 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
+    },
+    {
+      "id": "W7128316786",
+      "title": "Employee Welfare Practices and Organizational Financial Performance: A Panel Study",
+      "authors": [
+        {
+          "name": "Onipe Adabenege Yahaya",
+          "affiliation": "Nigerian Defence Academy"
+        }
+      ],
+      "abstract": "This study examines the relationship between employee welfare practices and organizational financial performance using panel data from 148 Nigerian firms over ten years (2015-2024). Employing fixed-effects and random-effects panel regression models, the research investigates how investments in employee welfare—measured through healthcare benefits, pension contributions, training expenditures, and safety programs—influence financial performance indicators including return on assets (ROA), return on equity (ROE), and Tobin's Q. Control variables include firm size, profitability, leverage, growth opportunities, firm age, and liquidity. The findings reveal statistically significant positive relationships between employee welfare practices and all three performance measures, with healthcare benefits and training expenditures showing the strongest associations. Post-estimation diagnostics confirm model robustness, while the Hausman test supports the fixed-effects specification. These results contribute to stakeholder theory and human capital theory by demonstrating that employee welfare investments generate measurable financial returns in emerging markets. The study provides evidence-based recommendations for corporate managers, policymakers, and human resource practitioners seeking to optimize welfare programs for sustainable competitive advantage.",
+      "publication_date": "2026-02-08",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_type": "journal",
+      "doi": "10.5281/zenodo.18528672",
+      "url": "https://doi.org/10.5281/zenodo.18528672",
+      "topics": [
+        "private_pensions"
+      ],
+      "concepts": [
+        {
+          "name": "Welfare",
+          "score": 0.657
+        },
+        {
+          "name": "Panel data",
+          "score": 0.603
+        },
+        {
+          "name": "Business",
+          "score": 0.582
+        },
+        {
+          "name": "Human capital",
+          "score": 0.49
+        },
+        {
+          "name": "Finance",
+          "score": 0.465
+        }
+      ],
+      "matched_by": "concept",
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7165682263",
@@ -5141,7 +5184,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7127647932",
@@ -5196,7 +5239,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7127639882",
@@ -5250,6 +5293,100 @@
       ],
       "matched_by": "keyword",
       "added_date": "2026-12-12"
+    },
+    {
+      "id": "W7127592864",
+      "title": "Family Institutions and the Global Fertility Transition",
+      "authors": [
+        {
+          "name": "Paula Eugenia Gobbi",
+          "affiliation": "Université libre de Bruxelles"
+        },
+        {
+          "name": "Anne Hannusch",
+          "affiliation": "University of Bonn"
+        },
+        {
+          "name": "Pauline Rossi",
+          "affiliation": "École Polytechnique"
+        }
+      ],
+      "abstract": "Much of the observed cross-country variation in fertility aligns with the predictions of classic theories of the fertility transition: countries with higher levels of human capital, higher GDP per capita, or lower mortality rates tend to exhibit lower fertility. However, when examining changes within countries over the past 60 years, larger fertility declines are only weakly associated with greater improvements in human capital, per capita GDP, or survival rates. To understand why, we focus on the role of family institutions, particularly marriage and inheritance customs. We argue that, together with the diffusion of cultural norms, they help explain variations in the timing, speed and magnitude of the fertility decline. We propose a stylized model integrating economic, health, institutional and cultural factors to study how these factors interact to shape fertility transition paths. We find that family institutions can mediate the effect of economic development by constraining fertility responses.",
+      "publication_date": "2026-02-01",
+      "source": "The Journal of Economic Perspectives",
+      "source_type": "journal",
+      "doi": "10.1257/jep.20251460",
+      "url": "https://doi.org/10.1257/jep.20251460",
+      "topics": [
+        "longevity_mortality"
+      ],
+      "concepts": [
+        {
+          "name": "Fertility",
+          "score": 0.894
+        },
+        {
+          "name": "Stylized fact",
+          "score": 0.789
+        },
+        {
+          "name": "Demographic transition",
+          "score": 0.725
+        },
+        {
+          "name": "Economics",
+          "score": 0.583
+        },
+        {
+          "name": "Demographic economics",
+          "score": 0.576
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-19"
+    },
+    {
+      "id": "W7127622621",
+      "title": "How Much Would Continued Low Fertility Affect the US Standard of Living?",
+      "authors": [
+        {
+          "name": "David Nathan Weil",
+          "affiliation": "Brown University"
+        }
+      ],
+      "abstract": "I assess the effect of continued sub-replacement fertility on age-adjusted consumption per capita. Channels assessed include transfers from working-age adults to children and the elderly, the effect of the labor force growth rate on required capital investment, sustainability of government debt, the interaction of population size with fixed natural resources (including a clean environment), and the effect of population size on the speed of technological progress. To isolate the effect of low fertility from other ongoing demographic changes, I use simulation models as well as projections from the United Nations and Social Security Administration that vary fertility rates while holding other factors constant. My main finding is that the impact of low fertility is likely to be negative but small. In addition, this negative impact arrives only after a long adjustment period. An increase in fertility back to the replacement rate would lower the standard of living for several decades.",
+      "publication_date": "2026-02-01",
+      "source": "The Journal of Economic Perspectives",
+      "source_type": "journal",
+      "doi": "10.1257/jep.20251462",
+      "url": "https://doi.org/10.1257/jep.20251462",
+      "topics": [
+        "public_pensions"
+      ],
+      "concepts": [
+        {
+          "name": "Fertility",
+          "score": 0.862
+        },
+        {
+          "name": "Total fertility rate",
+          "score": 0.701
+        },
+        {
+          "name": "Economics",
+          "score": 0.646
+        },
+        {
+          "name": "Social security",
+          "score": 0.565
+        },
+        {
+          "name": "Population",
+          "score": 0.526
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7128549714",
@@ -5309,100 +5446,6 @@
         {
           "name": "Point (geometry)",
           "score": 0.584
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-12-18"
-    },
-    {
-      "id": "W7127592864",
-      "title": "Family Institutions and the Global Fertility Transition",
-      "authors": [
-        {
-          "name": "Paula Eugenia Gobbi",
-          "affiliation": "Université libre de Bruxelles"
-        },
-        {
-          "name": "Anne Hannusch",
-          "affiliation": "University of Bonn"
-        },
-        {
-          "name": "Pauline Rossi",
-          "affiliation": "École Polytechnique"
-        }
-      ],
-      "abstract": "Much of the observed cross-country variation in fertility aligns with the predictions of classic theories of the fertility transition: countries with higher levels of human capital, higher GDP per capita, or lower mortality rates tend to exhibit lower fertility. However, when examining changes within countries over the past 60 years, larger fertility declines are only weakly associated with greater improvements in human capital, per capita GDP, or survival rates. To understand why, we focus on the role of family institutions, particularly marriage and inheritance customs. We argue that, together with the diffusion of cultural norms, they help explain variations in the timing, speed and magnitude of the fertility decline. We propose a stylized model integrating economic, health, institutional and cultural factors to study how these factors interact to shape fertility transition paths. We find that family institutions can mediate the effect of economic development by constraining fertility responses.",
-      "publication_date": "2026-02-01",
-      "source": "The Journal of Economic Perspectives",
-      "source_type": "journal",
-      "doi": "10.1257/jep.20251460",
-      "url": "https://doi.org/10.1257/jep.20251460",
-      "topics": [
-        "longevity_mortality"
-      ],
-      "concepts": [
-        {
-          "name": "Fertility",
-          "score": 0.894
-        },
-        {
-          "name": "Stylized fact",
-          "score": 0.789
-        },
-        {
-          "name": "Demographic transition",
-          "score": 0.725
-        },
-        {
-          "name": "Economics",
-          "score": 0.583
-        },
-        {
-          "name": "Demographic economics",
-          "score": 0.576
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-12-18"
-    },
-    {
-      "id": "W7127622621",
-      "title": "How Much Would Continued Low Fertility Affect the US Standard of Living?",
-      "authors": [
-        {
-          "name": "David Nathan Weil",
-          "affiliation": "Brown University"
-        }
-      ],
-      "abstract": "I assess the effect of continued sub-replacement fertility on age-adjusted consumption per capita. Channels assessed include transfers from working-age adults to children and the elderly, the effect of the labor force growth rate on required capital investment, sustainability of government debt, the interaction of population size with fixed natural resources (including a clean environment), and the effect of population size on the speed of technological progress. To isolate the effect of low fertility from other ongoing demographic changes, I use simulation models as well as projections from the United Nations and Social Security Administration that vary fertility rates while holding other factors constant. My main finding is that the impact of low fertility is likely to be negative but small. In addition, this negative impact arrives only after a long adjustment period. An increase in fertility back to the replacement rate would lower the standard of living for several decades.",
-      "publication_date": "2026-02-01",
-      "source": "The Journal of Economic Perspectives",
-      "source_type": "journal",
-      "doi": "10.1257/jep.20251462",
-      "url": "https://doi.org/10.1257/jep.20251462",
-      "topics": [
-        "public_pensions"
-      ],
-      "concepts": [
-        {
-          "name": "Fertility",
-          "score": 0.862
-        },
-        {
-          "name": "Total fertility rate",
-          "score": 0.701
-        },
-        {
-          "name": "Economics",
-          "score": 0.646
-        },
-        {
-          "name": "Social security",
-          "score": 0.565
-        },
-        {
-          "name": "Population",
-          "score": 0.526
         }
       ],
       "matched_by": "keyword",
@@ -5512,7 +5555,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7126120302",
@@ -5563,7 +5606,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7125009254",
@@ -5618,7 +5661,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7119008759",
@@ -5669,7 +5712,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7125736606",
@@ -5712,7 +5755,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W1504388888",
@@ -6329,7 +6372,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     },
     {
       "id": "W7116980467",
@@ -6377,15 +6420,15 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-18"
+      "added_date": "2026-12-19"
     }
   ],
   "meta": {
-    "last_updated": "2026-12-18T16:32:05Z",
-    "paper_count": 160,
+    "last_updated": "2026-12-19T15:38:31Z",
+    "paper_count": 161,
     "date_range": {
       "from": "2025-12-23",
-      "to": "2026-12-18"
+      "to": "2026-12-19"
     }
   }
 }
