@@ -10,7 +10,7 @@
         }
       ],
       "abstract": "Health insurance can affect both how much care patients receive and what that care costs, but causal evidence comparing major coverage sources is limited. Using linked administrative health care data from Colorado, this paper estimates the effects of Medicare relative to private insurance and Medicaid during medical emergencies. The results indicate that Medicare increases relative value units of care by 9.5% relative to private insurance and 12.3% relative to Medicaid. Yet relative to private insurance, Medicare reduces total health care costs by 46%, implying that Medicare’s lower prices more than offset the cost of the additional care. Relative to Medicaid, Medicare increases total costs by 27%. Medicare reduces patient out-of-pocket costs and financial risk relative to private insurance but increases them relative to Medicaid. The results show that coverage source can generate large differences in utilization and spending and that higher utilization across insurers does not necessarily lead to higher expenditures when payment rates differ substantially across insurers.",
-      "publication_date": "2026-12-22",
+      "publication_date": "2026-12-23",
       "source": "NBER Working Papers",
       "source_type": "working_paper",
       "doi": "",
@@ -20,7 +20,7 @@
       ],
       "concepts": [],
       "matched_by": "nber_rss",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7253906718",
@@ -72,7 +72,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w36115",
@@ -191,7 +191,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w36089",
@@ -332,7 +332,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7241659871",
@@ -557,7 +557,7 @@
           "affiliation": "Western University"
         },
         {
-          "name": "Sergio Ocampo-Diaz",
+          "name": "Sergio Ocampo",
           "affiliation": "Western University"
         },
         {
@@ -589,7 +589,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35990",
@@ -700,7 +700,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W4401872879",
@@ -747,7 +747,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35936",
@@ -938,7 +938,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7223364794",
@@ -989,7 +989,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7223240599",
@@ -1036,7 +1036,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7223186675",
@@ -1083,7 +1083,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7223120056",
@@ -1126,7 +1126,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-17"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35876",
@@ -1214,7 +1214,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35849",
@@ -1329,7 +1329,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35791",
@@ -1429,7 +1429,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7112995595",
@@ -1478,7 +1478,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7214584790",
@@ -1529,7 +1529,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35771",
@@ -1725,7 +1725,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7213451339",
@@ -1777,7 +1777,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35693",
@@ -1871,7 +1871,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35664",
@@ -1987,7 +1987,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35600",
@@ -2156,7 +2156,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35574",
@@ -2327,7 +2327,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7171724687",
@@ -2379,7 +2379,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W3137241514",
@@ -2422,7 +2422,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35441",
@@ -2679,7 +2679,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35430",
@@ -2993,7 +2993,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7168249942",
@@ -3036,7 +3036,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7168162437",
@@ -3092,7 +3092,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35396",
@@ -3200,7 +3200,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W4392730713",
@@ -3251,7 +3251,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7172277234",
@@ -3398,7 +3398,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W4399721650",
@@ -3449,7 +3449,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7166167703",
@@ -3496,7 +3496,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7165660871",
@@ -3543,7 +3543,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35323",
@@ -3718,7 +3718,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35280",
@@ -3833,7 +3833,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W4407850825",
@@ -3935,7 +3935,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7161946422",
@@ -3994,7 +3994,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35173",
@@ -4110,7 +4110,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35146",
@@ -4366,7 +4366,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7160173250",
@@ -4409,7 +4409,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7160076895",
@@ -4509,7 +4509,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7160037262",
@@ -4556,7 +4556,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7160040194",
@@ -4615,7 +4615,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w35082",
@@ -4847,7 +4847,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7140275549",
@@ -4890,7 +4890,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "nber_w34966",
@@ -5033,7 +5033,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W4389472826",
@@ -5077,7 +5077,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7131390878",
@@ -5125,7 +5125,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7130643125",
@@ -5176,7 +5176,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7128316786",
@@ -5219,7 +5219,7 @@
         }
       ],
       "matched_by": "concept",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7165682263",
@@ -5258,7 +5258,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7127647932",
@@ -5313,7 +5313,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7127639882",
@@ -5417,7 +5417,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7127622621",
@@ -5460,7 +5460,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7128549714",
@@ -5629,7 +5629,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7126120302",
@@ -5680,7 +5680,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7125009254",
@@ -5735,7 +5735,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7119008759",
@@ -5786,7 +5786,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7125736606",
@@ -5829,7 +5829,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W1504388888",
@@ -6446,7 +6446,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     },
     {
       "id": "W7116980467",
@@ -6494,15 +6494,15 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-22"
+      "added_date": "2026-12-23"
     }
   ],
   "meta": {
-    "last_updated": "2026-12-22T17:46:04Z",
+    "last_updated": "2026-12-23T17:39:42Z",
     "paper_count": 163,
     "date_range": {
       "from": "2025-12-23",
-      "to": "2026-12-22"
+      "to": "2026-12-23"
     }
   }
 }
