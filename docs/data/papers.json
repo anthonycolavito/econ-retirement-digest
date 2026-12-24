@@ -10,7 +10,7 @@
         }
       ],
       "abstract": "Health insurance can affect both how much care patients receive and what that care costs, but causal evidence comparing major coverage sources is limited. Using linked administrative health care data from Colorado, this paper estimates the effects of Medicare relative to private insurance and Medicaid during medical emergencies. The results indicate that Medicare increases relative value units of care by 9.5% relative to private insurance and 12.3% relative to Medicaid. Yet relative to private insurance, Medicare reduces total health care costs by 46%, implying that Medicare’s lower prices more than offset the cost of the additional care. Relative to Medicaid, Medicare increases total costs by 27%. Medicare reduces patient out-of-pocket costs and financial risk relative to private insurance but increases them relative to Medicaid. The results show that coverage source can generate large differences in utilization and spending and that higher utilization across insurers does not necessarily lead to higher expenditures when payment rates differ substantially across insurers.",
-      "publication_date": "2026-12-23",
+      "publication_date": "2026-12-24",
       "source": "NBER Working Papers",
       "source_type": "working_paper",
       "doi": "",
@@ -20,7 +20,54 @@
       ],
       "concepts": [],
       "matched_by": "nber_rss",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
+    },
+    {
+      "id": "W4376526927",
+      "title": "Forward-Looking Labor Supply Responses to Changes in Pension Wealth: Evidence from Germany",
+      "authors": [
+        {
+          "name": "Elisabeth Artmann",
+          "affiliation": "Institut für Arbeitsmarkt und Berufsforschung"
+        },
+        {
+          "name": "Nicola Fuchs‐Schündeln",
+          "affiliation": "Goethe University Frankfurt"
+        },
+        {
+          "name": "Giulia Giupponi",
+          "affiliation": "Center for Economic and Policy Research"
+        }
+      ],
+      "abstract": "We provide new evidence of forward-looking labor supply responses to changes in pension wealth. We exploit a 2014 German reform that increased pension wealth for mothers by an average of 4.4 percent per child born before January 1, 1992. Using administrative data on the universe of working histories, we implement a difference-in-differences design comparing women who had their first child before versus after January 1, 1992. We document significant reductions in labor earnings, driven by intensive margin responses. Our estimates imply that, on average, an extra euro of pension wealth reduces unconditional labor earnings by 54 cents. (JEL G51, H55, J22, J26, J32)",
+      "publication_date": "2026-12-23",
+      "source": "American Economic Journal: Applied Economics",
+      "source_type": "journal",
+      "doi": "10.1257/app.20240822",
+      "url": "https://doi.org/10.1257/app.20240822",
+      "topics": [
+        "private_pensions"
+      ],
+      "concepts": [
+        {
+          "name": "Labour economics",
+          "score": 0.662
+        },
+        {
+          "name": "Pension",
+          "score": 0.659
+        },
+        {
+          "name": "Economics",
+          "score": 0.598
+        },
+        {
+          "name": "Labour supply",
+          "score": 0.426
+        }
+      ],
+      "matched_by": "keyword",
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7253906718",
@@ -72,7 +119,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w36115",
@@ -191,7 +238,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w36089",
@@ -332,7 +379,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7241659871",
@@ -589,7 +636,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35990",
@@ -700,7 +747,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W4401872879",
@@ -747,7 +794,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35936",
@@ -938,7 +985,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7223364794",
@@ -989,7 +1036,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7223240599",
@@ -1036,7 +1083,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7223186675",
@@ -1083,7 +1130,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7223120056",
@@ -1214,7 +1261,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35849",
@@ -1329,7 +1376,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35791",
@@ -1429,7 +1476,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7112995595",
@@ -1478,7 +1525,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7214584790",
@@ -1529,7 +1576,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35771",
@@ -1725,7 +1772,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7213451339",
@@ -1777,7 +1824,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35693",
@@ -1871,7 +1918,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35664",
@@ -1987,7 +2034,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35600",
@@ -2156,7 +2203,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35574",
@@ -2327,7 +2374,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7171724687",
@@ -2379,7 +2426,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W3137241514",
@@ -2422,7 +2469,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35441",
@@ -2679,7 +2726,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35430",
@@ -2993,7 +3040,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7168249942",
@@ -3036,7 +3083,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7168162437",
@@ -3092,7 +3139,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35396",
@@ -3200,7 +3247,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W4392730713",
@@ -3251,7 +3298,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7172277234",
@@ -3398,7 +3445,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W4399721650",
@@ -3449,7 +3496,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7166167703",
@@ -3496,7 +3543,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7165660871",
@@ -3543,7 +3590,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35323",
@@ -3678,7 +3725,7 @@
       "title": "Do pensions enhance effort and selective retention?: Evidence from public schools",
       "authors": [
         {
-          "name": "Michael Bates",
+          "name": "Michael D. Bates",
           "affiliation": "University of California, Riverside"
         },
         {
@@ -3718,7 +3765,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35280",
@@ -3833,7 +3880,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W4407850825",
@@ -3935,7 +3982,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7161946422",
@@ -3994,7 +4041,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35173",
@@ -4110,7 +4157,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35146",
@@ -4366,7 +4413,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7160173250",
@@ -4409,7 +4456,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7160076895",
@@ -4509,7 +4556,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7160037262",
@@ -4556,7 +4603,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7160040194",
@@ -4615,7 +4662,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w35082",
@@ -4847,7 +4894,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7140275549",
@@ -4890,7 +4937,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "nber_w34966",
@@ -5033,7 +5080,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W4389472826",
@@ -5077,7 +5124,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7131390878",
@@ -5125,7 +5172,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7130643125",
@@ -5176,7 +5223,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7128316786",
@@ -5219,7 +5266,7 @@
         }
       ],
       "matched_by": "concept",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7165682263",
@@ -5258,7 +5305,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7127647932",
@@ -5313,7 +5360,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7127639882",
@@ -5417,7 +5464,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7127622621",
@@ -5460,7 +5507,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7128549714",
@@ -5629,7 +5676,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7126120302",
@@ -5680,7 +5727,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7125009254",
@@ -5735,7 +5782,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7119008759",
@@ -5786,7 +5833,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W7125736606",
@@ -5829,7 +5876,7 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     },
     {
       "id": "W1504388888",
@@ -6446,63 +6493,15 @@
         }
       ],
       "matched_by": "keyword",
-      "added_date": "2026-12-23"
-    },
-    {
-      "id": "W7116980467",
-      "title": "The size and distribution of augmented wealth – A look at Austria and beyond",
-      "authors": [
-        {
-          "name": "Markus Knell",
-          "affiliation": ""
-        },
-        {
-          "name": "Reinhard Koman",
-          "affiliation": ""
-        }
-      ],
-      "abstract": "This paper contributes to the literature on augmented wealth (the sum of public pension entitlements and net wealth) along three dimensions. First, it provides new country-specific estimates of augmented wealth for Austria in the year 2017 by combining data from the HFCS (Household Finance and Consumption Survey) and the social security registry. Second, it shows that the main results, which are based on statistical matching, are surprisingly similar to estimates that utilize direct survey responses or information on work history. This finding suggests that international comparisons might be possible even if the results are based on different methodologies. Third, the paper also contrasts the size and distribution of augmented wealth for Austria with comparable estimates for other countries. The household averages of the present value of pension entitlements and of private net wealth turn out to be similar (both amounting to around € 250,000), which is in line with the results for other countries like Switzerland, Germany, and the US. Also, the reduction in the Gini coefficient due to the inclusion of pension entitlements (a decrease from 0.73 to 0.53) is similar for Austria in comparison to other countries.",
-      "publication_date": "2025-12-23",
-      "source": "Journal of Pensions Economics and Finance",
-      "source_type": "journal",
-      "doi": "10.1017/s1474747225100115",
-      "url": "https://doi.org/10.1017/s1474747225100115",
-      "topics": [
-        "public_pensions",
-        "private_pensions"
-      ],
-      "concepts": [
-        {
-          "name": "Economics",
-          "score": 0.713
-        },
-        {
-          "name": "Gini coefficient",
-          "score": 0.619
-        },
-        {
-          "name": "Consumption (sociology)",
-          "score": 0.58
-        },
-        {
-          "name": "Distribution (mathematics)",
-          "score": 0.565
-        },
-        {
-          "name": "Social security",
-          "score": 0.554
-        }
-      ],
-      "matched_by": "keyword",
-      "added_date": "2026-12-23"
+      "added_date": "2026-12-24"
     }
   ],
   "meta": {
-    "last_updated": "2026-12-23T17:39:42Z",
+    "last_updated": "2026-12-24T17:29:02Z",
     "paper_count": 163,
     "date_range": {
-      "from": "2025-12-23",
-      "to": "2026-12-23"
+      "from": "2025-12-29",
+      "to": "2026-12-24"
     }
   }
 }
